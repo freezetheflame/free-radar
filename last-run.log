@@ -1,5 +1,5 @@
-FAIL deepseek           ValueError: no candidate lines
-OK   siliconflow        1 snippets
+OK   deepseek           1 snippets
+OK   siliconflow        2 snippets
 OK   bigmodel           3 snippets
 OK   aliyun-bailian     2 snippets
 FAIL volcengine         ValueError: no candidate lines
@@ -29,4 +29,4 @@ OK   gcp-startup        3 snippets
 OK   aws-activate       3 snippets
 OK   azure-students     3 snippets
 
-26 ok / 4 fail → 730 offers → docs/data.json
+26 ok / 4 fail → 740 offers → docs/data.json
