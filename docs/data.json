@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:00:58Z",
+ "generated_at": "2026-12-08T18:00:57Z",
  "ok": 26,
  "fail": 4,
  "offers": [
@@ -485,6 +485,32 @@
    "source_error": null
   },
   {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "提供免费体验档：1 个工作区、1 名成员、50 份知识文档、50MB 存储、3000 次触发事件、每月 5000 次 API 调用｜For trying out Dify's core features.",
+   "first_seen": "2026-12-08T18:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "开源社区版免费自托管，面向个人开发者与非商业项目，含公开仓库全部核心功能，仅单工作区｜For open-source enthusiasts, individual developers, and non-commercial projects.",
+   "first_seen": "2026-12-08T18:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "manus",
    "provider": "Manus",
    "type": "agent",
@@ -495,7 +521,7 @@
    "last_seen": "2026-12-05T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -508,7 +534,7 @@
    "last_seen": "2026-11-24T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -521,7 +547,7 @@
    "last_seen": "2026-11-26T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -534,7 +560,7 @@
    "last_seen": "2026-11-27T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -547,7 +573,7 @@
    "last_seen": "2026-11-27T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -560,7 +586,7 @@
    "last_seen": "2026-11-29T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -573,7 +599,7 @@
    "last_seen": "2026-11-29T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -586,7 +612,7 @@
    "last_seen": "2026-11-29T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -599,7 +625,7 @@
    "last_seen": "2026-11-30T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -612,7 +638,7 @@
    "last_seen": "2026-12-01T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -625,7 +651,7 @@
    "last_seen": "2026-12-01T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -638,7 +664,7 @@
    "last_seen": "2026-12-01T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -651,7 +677,7 @@
    "last_seen": "2026-12-02T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -664,7 +690,7 @@
    "last_seen": "2026-12-02T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -677,7 +703,7 @@
    "last_seen": "2026-12-04T00:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -690,7 +716,7 @@
    "last_seen": "2026-12-04T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -703,7 +729,7 @@
    "last_seen": "2026-12-05T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -716,7 +742,7 @@
    "last_seen": "2026-12-07T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -729,7 +755,7 @@
    "last_seen": "2026-12-07T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -742,7 +768,7 @@
    "last_seen": "2026-12-07T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -755,7 +781,7 @@
    "last_seen": "2026-12-08T06:00:57Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "manus",
@@ -768,7 +794,7 @@
    "last_seen": "2026-12-08T12:00:58Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "openhands",
@@ -805,6 +831,19 @@
    "text": "OpenHands Teams 可免费试用 30 天｜Try OpenHands Teams, free for 30 days →",
    "first_seen": "2026-11-18T18:00:57Z",
    "last_seen": "2026-12-05T18:00:57Z",
+   "status": "live",
+   "is_new": false,
+   "source_error": null
+  },
+  {
+   "sid": "openhands",
+   "provider": "OpenHands",
+   "type": "agent",
+   "region": "global",
+   "url": "https://www.all-hands.dev/",
+   "text": "OpenHands Teams 团队版可免费试用30天，无需先付费｜Try OpenHands Teams, free for 30 days →",
+   "first_seen": "2026-11-20T18:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -1260,6 +1299,19 @@
    "text": "个人开发者可免费下载并在本地运行开源版｜Download free",
    "first_seen": "2026-12-08T12:00:58Z",
    "last_seen": "2026-12-08T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "openhands",
+   "provider": "OpenHands",
+   "type": "agent",
+   "region": "global",
+   "url": "https://www.all-hands.dev/",
+   "text": "个人开发者版可免费下载，支持在本地运行 agent 并使用自选模型｜Download free",
+   "first_seen": "2026-12-08T18:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": true,
    "source_error": null
@@ -2032,6 +2084,19 @@
    "source_error": null
   },
   {
+   "sid": "cerebras",
+   "provider": "Cerebras",
+   "type": "api",
+   "region": "global",
+   "url": "https://www.cerebras.ai/pricing",
+   "text": "开发者自助按量付费，起步赠送5美元免费额度｜Self-serve pay-as-you-go with free $5 credit to start ***",
+   "first_seen": "2026-12-08T18:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "cloudflare-ai",
    "provider": "Cloudflare Workers AI",
    "type": "api",
@@ -2695,6 +2760,19 @@
    "source_error": null
   },
   {
+   "sid": "cloudflare-ai",
+   "provider": "Cloudflare Workers AI",
+   "type": "api",
+   "region": "global",
+   "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "text": "Workers Free 计划永久免费：每天 10,000 Neurons 额度，所有限额每日 00:00 UTC 重置。｜allocation\nWorkers Free\n10,000 Neurons per day\nN/A - Upgrade to Workers Paid",
+   "first_seen": "2026-12-08T18:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "deepseek",
    "provider": "DeepSeek 开放平台",
    "type": "api",
@@ -2705,7 +2783,7 @@
    "last_seen": "2026-11-25T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "deepseek",
@@ -2718,7 +2796,7 @@
    "last_seen": "2026-12-04T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "google-ai",
@@ -2728,7 +2806,7 @@
    "url": "https://ai.google.dev/gemini-api/docs/pricing",
    "text": "Input price | Free of charge | $1.50",
    "first_seen": "2026-11-12T18:00:58Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -2741,7 +2819,7 @@
    "url": "https://ai.google.dev/gemini-api/docs/pricing",
    "text": "Output price (including thinking tokens) | Free of charge | $7.50",
    "first_seen": "2026-11-12T18:00:58Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -2754,7 +2832,7 @@
    "url": "https://ai.google.dev/gemini-api/docs/pricing",
    "text": "Context caching price | Free of charge | $0.075 Implicit caching only (explicit caching is not supported).",
    "first_seen": "2026-11-12T18:00:58Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -3053,7 +3131,7 @@
    "url": "https://build.nvidia.com/",
    "text": "The free tier runs on rate limits - up to 40 requests per minute (RPM) for most models, with no per-token billing. Your personal rate limit is shown in the top-right of the dashboard.",
    "first_seen": "2026-11-08T00:00:57Z",
-   "last_seen": "2026-12-03T12:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -3797,7 +3875,7 @@
    "last_seen": "2026-11-24T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3810,7 +3888,7 @@
    "last_seen": "2026-11-25T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3823,7 +3901,7 @@
    "last_seen": "2026-11-26T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3836,7 +3914,7 @@
    "last_seen": "2026-11-26T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3849,7 +3927,7 @@
    "last_seen": "2026-11-27T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3862,7 +3940,7 @@
    "last_seen": "2026-11-27T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3875,7 +3953,7 @@
    "last_seen": "2026-11-27T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3888,7 +3966,7 @@
    "last_seen": "2026-11-27T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3901,7 +3979,7 @@
    "last_seen": "2026-11-28T00:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3914,7 +3992,7 @@
    "last_seen": "2026-11-28T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3927,7 +4005,7 @@
    "last_seen": "2026-11-28T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3940,7 +4018,7 @@
    "last_seen": "2026-11-28T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3953,7 +4031,7 @@
    "last_seen": "2026-11-29T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3966,7 +4044,7 @@
    "last_seen": "2026-11-29T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3979,7 +4057,7 @@
    "last_seen": "2026-11-30T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -3992,7 +4070,7 @@
    "last_seen": "2026-11-30T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4005,7 +4083,7 @@
    "last_seen": "2026-12-07T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4018,7 +4096,7 @@
    "last_seen": "2026-11-30T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4031,7 +4109,7 @@
    "last_seen": "2026-12-01T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4044,7 +4122,7 @@
    "last_seen": "2026-12-01T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4057,7 +4135,7 @@
    "last_seen": "2026-12-01T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4070,7 +4148,7 @@
    "last_seen": "2026-12-01T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4083,7 +4161,7 @@
    "last_seen": "2026-12-02T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4096,7 +4174,7 @@
    "last_seen": "2026-12-02T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4109,7 +4187,7 @@
    "last_seen": "2026-12-02T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4122,7 +4200,7 @@
    "last_seen": "2026-12-02T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4135,7 +4213,7 @@
    "last_seen": "2026-12-03T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4148,7 +4226,7 @@
    "last_seen": "2026-12-03T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4161,7 +4239,7 @@
    "last_seen": "2026-12-04T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4174,7 +4252,7 @@
    "last_seen": "2026-12-03T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4187,7 +4265,7 @@
    "last_seen": "2026-12-04T00:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4200,7 +4278,7 @@
    "last_seen": "2026-12-04T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4213,7 +4291,7 @@
    "last_seen": "2026-12-04T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4226,7 +4304,7 @@
    "last_seen": "2026-12-04T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4239,7 +4317,7 @@
    "last_seen": "2026-12-05T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4252,7 +4330,7 @@
    "last_seen": "2026-12-05T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4265,7 +4343,7 @@
    "last_seen": "2026-12-05T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4278,7 +4356,7 @@
    "last_seen": "2026-12-05T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4291,7 +4369,7 @@
    "last_seen": "2026-12-05T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4304,7 +4382,7 @@
    "last_seen": "2026-12-06T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4317,7 +4395,7 @@
    "last_seen": "2026-12-06T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4330,7 +4408,7 @@
    "last_seen": "2026-12-06T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4343,7 +4421,7 @@
    "last_seen": "2026-12-07T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "together",
@@ -4356,7 +4434,7 @@
    "last_seen": "2026-12-07T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -4509,7 +4587,7 @@
    "url": "https://open.bigmodel.cn/pricing",
    "text": "文本模型 GLM-4.7-Flash 永久免费，200K 上下文，输入、输出、缓存均免费｜文本模型 GLM-4.7-Flash（200K上下文）：输入免费、输出免费、缓存免费",
    "first_seen": "2026-11-10T06:00:57Z",
-   "last_seen": "2026-12-05T06:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -4522,7 +4600,7 @@
    "url": "https://open.bigmodel.cn/pricing",
    "text": "视觉模型 GLM-4.6V-Flash 免费，输入、输出、缓存均免费｜视觉模型 GLM-4.6V-Flash：输入免费、输出免费、缓存免费",
    "first_seen": "2026-11-11T06:00:57Z",
-   "last_seen": "2026-11-25T06:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -5854,6 +5932,19 @@
    "source_error": null
   },
   {
+   "sid": "volcengine",
+   "provider": "火山方舟",
+   "type": "api",
+   "region": "cn",
+   "url": "https://www.volcengine.com/docs/82379/1099320",
+   "text": "首次开通 Managed Agents 即赠免费额度包：30小时 Agent 运行时 + 500次 web_search，每账号限一次，有效期2年｜Managed Agents 首次开通即赠送免费额度包:30 小时 Agent 运行时 + 500 次 web_search 调用。",
+   "first_seen": "2026-12-08T18:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "siliconflow",
    "provider": "硅基流动 SiliconFlow",
    "type": "api",
@@ -5864,7 +5955,7 @@
    "last_seen": "2026-12-07T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -5877,7 +5968,7 @@
    "last_seen": "2026-11-24T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -5890,7 +5981,7 @@
    "last_seen": "2026-11-24T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -5903,7 +5994,7 @@
    "last_seen": "2026-11-24T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -5916,7 +6007,7 @@
    "last_seen": "2026-11-25T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -5929,7 +6020,7 @@
    "last_seen": "2026-11-25T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -5942,7 +6033,7 @@
    "last_seen": "2026-11-25T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -5955,7 +6046,7 @@
    "last_seen": "2026-11-25T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -5968,7 +6059,7 @@
    "last_seen": "2026-11-25T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -5981,7 +6072,7 @@
    "last_seen": "2026-11-25T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -5994,7 +6085,7 @@
    "last_seen": "2026-11-26T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6007,7 +6098,7 @@
    "last_seen": "2026-12-02T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6020,7 +6111,7 @@
    "last_seen": "2026-11-27T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6033,7 +6124,7 @@
    "last_seen": "2026-11-27T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6046,7 +6137,7 @@
    "last_seen": "2026-11-27T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6059,7 +6150,7 @@
    "last_seen": "2026-11-27T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6072,7 +6163,7 @@
    "last_seen": "2026-11-27T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6085,7 +6176,7 @@
    "last_seen": "2026-11-29T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6098,7 +6189,7 @@
    "last_seen": "2026-11-29T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6111,7 +6202,7 @@
    "last_seen": "2026-11-29T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6124,7 +6215,7 @@
    "last_seen": "2026-11-29T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6137,7 +6228,7 @@
    "last_seen": "2026-11-29T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6150,7 +6241,7 @@
    "last_seen": "2026-11-30T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6163,7 +6254,7 @@
    "last_seen": "2026-11-30T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6176,7 +6267,7 @@
    "last_seen": "2026-11-30T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6189,7 +6280,7 @@
    "last_seen": "2026-11-30T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6202,7 +6293,7 @@
    "last_seen": "2026-11-30T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6215,7 +6306,7 @@
    "last_seen": "2026-11-30T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6228,7 +6319,7 @@
    "last_seen": "2026-12-01T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6241,7 +6332,7 @@
    "last_seen": "2026-12-01T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6254,7 +6345,7 @@
    "last_seen": "2026-12-01T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6267,7 +6358,7 @@
    "last_seen": "2026-12-01T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6280,7 +6371,7 @@
    "last_seen": "2026-12-03T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6293,7 +6384,7 @@
    "last_seen": "2026-12-03T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6306,7 +6397,7 @@
    "last_seen": "2026-12-04T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6319,7 +6410,7 @@
    "last_seen": "2026-12-05T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6332,7 +6423,7 @@
    "last_seen": "2026-12-05T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6345,7 +6436,7 @@
    "last_seen": "2026-12-05T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6358,7 +6449,7 @@
    "last_seen": "2026-12-05T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6371,7 +6462,7 @@
    "last_seen": "2026-12-06T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6384,7 +6475,7 @@
    "last_seen": "2026-12-06T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6397,7 +6488,7 @@
    "last_seen": "2026-12-06T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6410,7 +6501,7 @@
    "last_seen": "2026-12-06T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6423,7 +6514,7 @@
    "last_seen": "2026-12-06T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6436,7 +6527,7 @@
    "last_seen": "2026-12-08T00:00:57Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6449,7 +6540,7 @@
    "last_seen": "2026-12-08T00:00:57Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6462,7 +6553,7 @@
    "last_seen": "2026-12-08T06:00:57Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6475,7 +6566,7 @@
    "last_seen": "2026-12-08T06:00:57Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6488,7 +6579,7 @@
    "last_seen": "2026-12-08T12:00:58Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "siliconflow",
@@ -6501,7 +6592,7 @@
    "last_seen": "2026-12-08T12:00:58Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
   },
   {
    "sid": "kaggle",
@@ -7245,6 +7336,19 @@
    "source_error": null
   },
   {
+   "sid": "kaggle",
+   "provider": "Kaggle Notebooks",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+   "text": "每周免费GPU配额30小时，每周重置，可能因需求提高｜You can use up to a quota limit per week of GPU. The quota resets weekly and is 30 hours or sometimes higher depending on demand and resources",
+   "first_seen": "2026-12-08T18:00:57Z",
+   "last_seen": "2026-12-08T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "modal",
    "provider": "Modal",
    "type": "gpu",
@@ -7252,7 +7356,7 @@
    "url": "https://modal.com/pricing",
    "text": "$30 / month free credits",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -8994,7 +9098,7 @@
    "url": "https://github.com/google-gemini/gemini-cli",
    "text": "No free tier or Google AI plans: Free individual access and Google AI Pro / Ultra (Google One) moved to Antigravity CLI on June 18, 2026 ( transition post ).",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9722,7 +9826,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "$1,000 in Azure credits instantly—no application required",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9735,7 +9839,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Unlock up to $5,000 in total credits with business verification",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9748,7 +9852,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Credits valid for 90 days (initial) and 180 days (post-verification)",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9800,7 +9904,7 @@
    "url": "https://education.github.com/pack",
    "text": "$50 in MongoDB Atlas Credits, plus access to MongoDB Compass and MongoDB University including free certification valued at $150.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9813,7 +9917,7 @@
    "url": "https://education.github.com/pack",
    "text": "Get $25 in Stripe credits to offset fees on products including Stripe Payments, Billing, and more.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9826,7 +9930,7 @@
    "url": "https://education.github.com/pack",
    "text": "Free 6-month trial while you are a student.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9839,7 +9943,7 @@
    "url": "https://cloud.google.com/startup",
    "text": "获享 $300 赠金以及 20 多种提供“始终免费”用量的产品。",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9852,7 +9956,7 @@
    "url": "https://cloud.google.com/startup",
    "text": "AI 赋能的云原生数据迁移服务，可免费使用。",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-08T12:00:58Z",
+   "last_seen": "2026-12-08T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9864,9 +9968,9 @@
    "name": "DeepSeek 开放平台",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-08T00:00:57Z",
-   "last_error": "ValueError: no candidate lines",
-   "fail_count": 2
+   "last_ok": "2026-12-08T18:00:57Z",
+   "last_error": null,
+   "fail_count": 0
   },
   {
    "sid": "siliconflow",
@@ -9874,15 +9978,15 @@
    "type": "api",
    "region": "cn",
    "last_ok": "2026-12-08T12:00:58Z",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>",
+   "fail_count": 1
   },
   {
    "sid": "bigmodel",
    "name": "智谱 BigModel",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9891,7 +9995,7 @@
    "name": "阿里云百炼",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9900,7 +10004,7 @@
    "name": "火山方舟",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9911,7 +10015,7 @@
    "region": "global",
    "last_ok": "2026-11-26T00:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 50
+   "fail_count": 51
   },
   {
    "sid": "groq",
@@ -9920,14 +10024,14 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 142
+   "fail_count": 143
   },
   {
    "sid": "cerebras",
    "name": "Cerebras",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9936,16 +10040,16 @@
    "name": "Together AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-08T06:00:57Z",
-   "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "fail_count": 1
+   "last_ok": "2026-12-08T18:00:57Z",
+   "last_error": null,
+   "fail_count": 0
   },
   {
    "sid": "google-ai",
    "name": "Google Gemini API",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9954,7 +10058,7 @@
    "name": "Mistral AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9963,7 +10067,7 @@
    "name": "Cloudflare Workers AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9972,7 +10076,7 @@
    "name": "NVIDIA NIM",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9983,14 +10087,14 @@
    "region": "global",
    "last_ok": "2026-11-30T18:00:57Z",
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "fail_count": 31
+   "fail_count": 32
   },
   {
    "sid": "windsurf",
    "name": "Windsurf",
    "type": "harness",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9999,7 +10103,7 @@
    "name": "Gemini CLI",
    "type": "harness",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10008,7 +10112,7 @@
    "name": "Qwen Code",
    "type": "harness",
    "region": "cn",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10017,7 +10121,7 @@
    "name": "OpenHands",
    "type": "agent",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10027,15 +10131,15 @@
    "type": "agent",
    "region": "global",
    "last_ok": "2026-12-08T12:00:58Z",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "ValueError: no candidate lines",
+   "fail_count": 1
   },
   {
    "sid": "dify",
    "name": "Dify",
    "type": "agent",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10044,7 +10148,7 @@
    "name": "Modal",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10055,7 +10159,7 @@
    "region": "global",
    "last_ok": "2026-11-04T12:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 136
+   "fail_count": 137
   },
   {
    "sid": "vast",
@@ -10064,7 +10168,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 142
+   "fail_count": 143
   },
   {
    "sid": "lambda",
@@ -10073,7 +10177,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 142
+   "fail_count": 143
   },
   {
    "sid": "colab",
@@ -10082,14 +10186,14 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 142
+   "fail_count": 143
   },
   {
    "sid": "kaggle",
    "name": "Kaggle Notebooks",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10098,7 +10202,7 @@
    "name": "GitHub Student Pack",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10107,7 +10211,7 @@
    "name": "Google for Startups Cloud",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10116,7 +10220,7 @@
    "name": "AWS Activate",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10125,7 +10229,7 @@
    "name": "Azure for Students",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-08T12:00:58Z",
+   "last_ok": "2026-12-08T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   }
