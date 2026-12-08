@@ -1,5 +1,5 @@
 OK   deepseek           1 snippets
-OK   siliconflow        2 snippets
+OK   siliconflow        3 snippets
 OK   bigmodel           3 snippets
 OK   aliyun-bailian     2 snippets
 OK   volcengine         3 snippets
@@ -16,7 +16,7 @@ OK   windsurf           1 snippets
 OK   gemini-cli         1 snippets
 OK   qwen-code          1 snippets
 OK   openhands          1 snippets
-OK   manus              1 snippets
+FAIL manus              ValueError: no candidate lines
 OK   dify               1 snippets
 OK   modal              2 snippets
 FAIL runpod             ValueError: no candidate lines
@@ -29,4 +29,4 @@ OK   gcp-startup        3 snippets
 OK   aws-activate       3 snippets
 OK   azure-students     3 snippets
 
-26 ok / 4 fail → 762 offers → docs/data.json
+26 ok / 4 fail → 730 offers → docs/data.json
