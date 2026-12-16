@@ -1,24 +1,24 @@
-FAIL deepseek           ValueError: no candidate lines
+OK   deepseek           1 snippets
 OK   siliconflow        3 snippets
 OK   bigmodel           3 snippets
 OK   aliyun-bailian     2 snippets
-OK   volcengine         1 snippets
+OK   volcengine         3 snippets
 FAIL openrouter         ValueError: no candidate lines
 FAIL groq               ValueError: no candidate lines
 OK   cerebras           2 snippets
 OK   together           1 snippets
 OK   google-ai          3 snippets
-FAIL mistral            ValueError: no candidate lines
+OK   mistral            3 snippets
 OK   cloudflare-ai      1 snippets
 OK   nvidia-nim         1 snippets
 FAIL cursor             HTTPError: HTTP Error 403: Forbidden
-OK   windsurf           1 snippets
+OK   windsurf           2 snippets
 OK   gemini-cli         1 snippets
 OK   qwen-code          1 snippets
-FAIL openhands          ValueError: no candidate lines
+OK   openhands          1 snippets
 OK   manus              1 snippets
-OK   dify               2 snippets
-OK   modal              2 snippets
+OK   dify               1 snippets
+OK   modal              3 snippets
 FAIL runpod             ValueError: no candidate lines
 FAIL vast               ValueError: no candidate lines
 FAIL lambda             ValueError: no candidate lines
@@ -26,7 +26,7 @@ FAIL colab              ValueError: no candidate lines
 OK   kaggle             1 snippets
 OK   github-student     3 snippets
 OK   gcp-startup        3 snippets
-OK   aws-activate       1 snippets
+OK   aws-activate       2 snippets
 OK   azure-students     3 snippets
 
-26 ok / 4 fail → 710 offers → docs/data.json
+26 ok / 4 fail → 679 offers → docs/data.json
