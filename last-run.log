@@ -1,9 +1,9 @@
-OK   deepseek           2 snippets
+OK   deepseek           1 snippets
 OK   siliconflow        3 snippets
 OK   bigmodel           3 snippets
 OK   aliyun-bailian     2 snippets
-FAIL volcengine         TimeoutError: The read operation timed out
-OK   openrouter         1 snippets
+OK   volcengine         2 snippets
+FAIL openrouter         ValueError: no candidate lines
 FAIL groq               ValueError: no candidate lines
 OK   cerebras           1 snippets
 OK   together           1 snippets
@@ -15,18 +15,18 @@ FAIL cursor             HTTPError: HTTP Error 403: Forbidden
 OK   windsurf           1 snippets
 OK   gemini-cli         1 snippets
 OK   qwen-code          1 snippets
-FAIL openhands          ValueError: no candidate lines
+FAIL openhands          URLError: <urlopen error timed out>
 FAIL manus              ValueError: no candidate lines
-OK   dify               3 snippets
+OK   dify               1 snippets
 OK   modal              3 snippets
 FAIL runpod             ValueError: no candidate lines
 FAIL vast               ValueError: no candidate lines
 FAIL lambda             ValueError: no candidate lines
 FAIL colab              ValueError: no candidate lines
-OK   kaggle             2 snippets
+OK   kaggle             1 snippets
 OK   github-student     3 snippets
 OK   gcp-startup        3 snippets
-OK   aws-activate       1 snippets
-OK   azure-students     3 snippets
+OK   aws-activate       2 snippets
+OK   azure-students     2 snippets
 
-26 ok / 4 fail → 746 offers → docs/data.json
+26 ok / 4 fail → 759 offers → docs/data.json
