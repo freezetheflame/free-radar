@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:00:57Z",
+ "generated_at": "2026-12-22T06:00:57Z",
  "ok": 26,
  "fail": 4,
  "offers": [
@@ -797,6 +797,45 @@
    "source_error": null
   },
   {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "免费沙箱版：每月500次应用运行、最多5个应用、1名成员、50个知识文档、50MB存储、共1000次触发器事件｜Start for Free 500 app runs / month Includes 500 app runs per workspace per month. Each app execution counts as one run when it starts. Runs are shared across your workspace.",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "免费沙箱版含一次性200 AI额度，仅限基础模型，用完可用自带API Key｜200 AI credits total (basic models) Use your one-time AI credits to run supported basic models. Credit usage varies by model. You can also use your own API key at your provider’s rates, even after your credits run out.",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "社区版开源免费，可自托管部署；面向个人开发者及非商业项目，单工作区，含公共仓库全部核心功能｜Community\nFor open-source enthusiasts, individual developers, and non-commercial projects.\nGet Started Free Features:\nAll Core Features Released Under the Public Repository\nSingle Workspace\nComplies with Dify Open Source License",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "manus",
    "provider": "Manus",
    "type": "agent",
@@ -1221,6 +1260,32 @@
    "text": "限时2天13小时：每消费$20可得1张免费视频通行证，含1小时MAGI-2视频生成｜Free Video Pass · Get 1 pass for every $20 spent · 1 hr of MAGI-2 video generation Ends in 2d 13h",
    "first_seen": "2026-12-22T00:00:57Z",
    "last_seen": "2026-12-22T00:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "manus",
+   "provider": "Manus",
+   "type": "agent",
+   "region": "global",
+   "url": "https://manus.im/pricing",
+   "text": "免费档：每日300 credits，用于研究、网站与幻灯片，Manus 2.0 Lite，支持同时3个任务、2个自动化｜300 credits / day",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "manus",
+   "provider": "Manus",
+   "type": "agent",
+   "region": "global",
+   "url": "https://manus.im/pricing",
+   "text": "限时活动：每消费$20获赠1张MAGI-2视频生成通行证（1小时生成），剩余2天7小时结束｜Free Video Pass Free Video Pass · Get 1 pass for every $20 spent · 1 hr of MAGI-2 video generation Ends in 2d 7h",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": true,
    "source_error": null
@@ -2019,6 +2084,32 @@
    "source_error": null
   },
   {
+   "sid": "cerebras",
+   "provider": "Cerebras",
+   "type": "api",
+   "region": "global",
+   "url": "https://www.cerebras.ai/pricing",
+   "text": "开发者自助按量付费套餐新用户赠送 $5 免费额度｜Self-serve pay-as-you-go with free $5 credit to start ***",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "cerebras",
+   "provider": "Cerebras",
+   "type": "api",
+   "region": "global",
+   "url": "https://www.cerebras.ai/pricing",
+   "text": "Inkling 2 Small 模型可在 Cerebras 上试用评估，截止 2027年1月13日｜****Inkling 2 Small - Available for evaluation on Cerebras until January 13, 2027_",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "cloudflare-ai",
    "provider": "Cloudflare Workers AI",
    "type": "api",
@@ -2786,6 +2877,19 @@
    "source_error": null
   },
   {
+   "sid": "cloudflare-ai",
+   "provider": "Cloudflare Workers AI",
+   "type": "api",
+   "region": "global",
+   "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "text": "Workers Free 计划永久提供每天 10,000 个 Neurons 免费额度，额度每天 00:00 UTC 重置，超出即失败｜Workers Free\n10,000 Neurons per day\nN/A - Upgrade to Workers Paid",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "deepseek",
    "provider": "DeepSeek 开放平台",
    "type": "api",
@@ -2796,7 +2900,7 @@
    "last_seen": "2026-12-11T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "deepseek",
@@ -2809,7 +2913,7 @@
    "last_seen": "2026-12-17T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "google-ai",
@@ -2822,7 +2926,7 @@
    "last_seen": "2026-12-22T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
   },
   {
    "sid": "google-ai",
@@ -2835,7 +2939,7 @@
    "last_seen": "2026-12-22T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
   },
   {
    "sid": "google-ai",
@@ -2848,7 +2952,7 @@
    "last_seen": "2026-12-22T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
   },
   {
    "sid": "google-ai",
@@ -2861,7 +2965,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
   },
   {
    "sid": "google-ai",
@@ -2874,7 +2978,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
   },
   {
    "sid": "mistral",
@@ -3262,6 +3366,19 @@
    "text": "Vibe 提供免费档：可在 Web 和移动端使用，但消息、网页搜索与编码会话次数有限｜* Test out Vibe’s capabilities.\n* Access on web and mobile.\n* Limited messages and web searches.\n* Limited coding sessions.",
    "first_seen": "2026-12-22T00:00:57Z",
    "last_seen": "2026-12-22T00:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "mistral",
+   "provider": "Mistral AI",
+   "type": "api",
+   "region": "global",
+   "url": "https://mistral.ai/pricing",
+   "text": "免费档：可使用Vibe，消息与网页搜索次数有限，编码会话有限，基础图像生成，100+连接器｜* Limited messages and web searches.\n* Limited coding sessions.\n* Basic image generation and editing.\n* 100+ connectors.",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": true,
    "source_error": null
@@ -4268,6 +4385,32 @@
    "source_error": null
   },
   {
+   "sid": "nvidia-nim",
+   "provider": "NVIDIA NIM",
+   "type": "api",
+   "region": "global",
+   "url": "https://build.nvidia.com/",
+   "text": "永久免费档：build.nvidia.com 所有模型可免费原型调用，按速率限制，无按token计费｜The free tier runs on rate limits - up to 40 requests per minute (RPM) for most models, with no per-token billing.",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "nvidia-nim",
+   "provider": "NVIDIA NIM",
+   "type": "api",
+   "region": "global",
+   "url": "https://build.nvidia.com/",
+   "text": "所有 NIM 模型均可免费用于原型验证，超速率限制后再转为部署或合作端点｜All models on [build.nvidia.com](https://build.nvidia.com/) are free to prototype with. Once you hit rate limits, see the Deploy section to use partner endpoints or deploy a NIM locally.",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "openrouter",
    "provider": "OpenRouter",
    "type": "api",
@@ -4314,7 +4457,7 @@
    "url": "https://open.bigmodel.cn/pricing",
    "text": "以上均为API按量计费价格，缓存存储限时免费。",
    "first_seen": "2026-11-05T00:00:57Z",
-   "last_seen": "2026-12-21T18:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -4327,7 +4470,7 @@
    "url": "https://open.bigmodel.cn/pricing",
    "text": "* 缓存存储：将上下文缓存起来，按“元/百万tokens/小时”计费，目前多数模型为限时免费。",
    "first_seen": "2026-11-05T00:00:57Z",
-   "last_seen": "2026-12-21T18:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -5391,6 +5534,19 @@
    "type": "api",
    "region": "cn",
    "url": "https://www.volcengine.com/docs/82379/1099320",
+   "text": "联网内容插件实时搜索公开域内容，每月赠送 20K 次免费调用额度｜实时搜索互联网公开域内容，每月提供 20K 次免费额度。",
+   "first_seen": "2026-11-19T12:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": false,
+   "source_error": null
+  },
+  {
+   "sid": "volcengine",
+   "provider": "火山方舟",
+   "type": "api",
+   "region": "cn",
+   "url": "https://www.volcengine.com/docs/82379/1099320",
    "text": "联网内容插件实时搜索互联网公开内容，每月 20K 次免费额度｜实时搜索互联网公开域内容，每月提供 20K 次免费额度。",
    "first_seen": "2026-11-26T00:00:57Z",
    "last_seen": "2026-12-20T00:00:57Z",
@@ -6101,6 +6257,19 @@
    "source_error": null
   },
   {
+   "sid": "volcengine",
+   "provider": "火山方舟",
+   "type": "api",
+   "region": "cn",
+   "url": "https://www.volcengine.com/docs/82379/1099320",
+   "text": "Managed Agents 首次开通赠送免费额度包：30 小时 Agent 运行时 + 500 次 web_search 调用；每个账号仅一次，有效期 2 年｜Managed Agents 首次开通即赠送免费额度包: 30 小时 Agent 运行时 + 500 次 web_search 调用 。",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "siliconflow",
    "provider": "硅基流动 SiliconFlow",
    "type": "api",
@@ -6108,7 +6277,7 @@
    "url": "https://siliconflow.cn/pricing",
    "text": "输入 UTF-8 字节 每千字符（UTF-8） 免费",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-21T12:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -7375,6 +7544,19 @@
    "source_error": null
   },
   {
+   "sid": "kaggle",
+   "provider": "Kaggle Notebooks",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+   "text": "Kaggle Notebooks 提供免费 GPU 算力，每周配额 30 小时（视资源可能更高），按周重置｜You can use up to a quota limit per week of GPU. The quota resets weekly and is 30 hours or sometimes higher depending on demand and resources",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "modal",
    "provider": "Modal",
    "type": "gpu",
@@ -7604,6 +7786,19 @@
    "text": "学术计划：研究生、实验室及研究者可申请最高 $10k 免费计算额度｜Graduate students, labs, and researchers can get up to $10k free compute credits on Modal",
    "first_seen": "2026-12-05T18:00:57Z",
    "last_seen": "2026-12-18T18:00:58Z",
+   "status": "live",
+   "is_new": false,
+   "source_error": null
+  },
+  {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "Starter 免费档：$0/月，每月含 $30 免费计算额度（GPU/CPU/内存），最多3席位｜Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month.",
+   "first_seen": "2026-12-06T12:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -8675,6 +8870,32 @@
    "source_error": null
   },
   {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "免费档含每月1 TiB免费网络出口流量｜1 TiB / month free network egress",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "Volumes 存储每月含1 TiB免费额度｜*includes 1 TiB / mo free",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "gemini-cli",
    "provider": "Gemini CLI",
    "type": "harness",
@@ -8682,7 +8903,7 @@
    "url": "https://github.com/google-gemini/gemini-cli",
    "text": "No free tier or Google AI plans: Free individual access and Google AI Pro / Ultra (Google One) moved to Antigravity CLI on June 18, 2026 ( transition post ).",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-22T00:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9442,6 +9663,32 @@
    "source_error": null
   },
   {
+   "sid": "windsurf",
+   "provider": "Windsurf",
+   "type": "harness",
+   "region": "global",
+   "url": "https://windsurf.com/pricing",
+   "text": "永久免费档$0/月：含少量agent使用额度、模型受限、无限行内编辑与Tab补全、每用户2个Free模式并发会话｜The Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions.",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "windsurf",
+   "provider": "Windsurf",
+   "type": "harness",
+   "region": "global",
+   "url": "https://windsurf.com/pricing",
+   "text": "永久免费档每用户2个Free模式并发会话｜2 per user",
+   "first_seen": "2026-12-22T06:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "aws-activate",
    "provider": "AWS Activate",
    "type": "student",
@@ -9462,7 +9709,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "$1,000 in Azure credits instantly—no application required",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-22T00:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9475,7 +9722,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Unlock up to $5,000 in total credits with business verification",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-22T00:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9488,7 +9735,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Credits valid for 90 days (initial) and 180 days (post-verification)",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-22T00:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9670,7 +9917,7 @@
    "url": "https://education.github.com/pack",
    "text": "$50 in MongoDB Atlas Credits, plus access to MongoDB Compass and MongoDB University including free certification valued at $150.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-22T00:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9683,7 +9930,7 @@
    "url": "https://education.github.com/pack",
    "text": "Get $25 in Stripe credits to offset fees on products including Stripe Payments, Billing, and more.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-22T00:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9696,7 +9943,7 @@
    "url": "https://education.github.com/pack",
    "text": "Free 6-month trial while you are a student.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-22T00:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9709,7 +9956,7 @@
    "url": "https://cloud.google.com/startup",
    "text": "获享 $300 赠金以及 20 多种提供“始终免费”用量的产品。",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-22T00:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9722,7 +9969,7 @@
    "url": "https://cloud.google.com/startup",
    "text": "AI 赋能的云原生数据迁移服务，可免费使用。",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-22T00:00:57Z",
+   "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9748,15 +9995,15 @@
    "type": "api",
    "region": "cn",
    "last_ok": "2026-12-22T00:00:57Z",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "ValueError: no candidate lines",
+   "fail_count": 1
   },
   {
    "sid": "siliconflow",
    "name": "硅基流动 SiliconFlow",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9765,7 +10012,7 @@
    "name": "智谱 BigModel",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9774,7 +10021,7 @@
    "name": "阿里云百炼",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9783,7 +10030,7 @@
    "name": "火山方舟",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9792,7 +10039,7 @@
    "name": "OpenRouter",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9803,14 +10050,14 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 196
+   "fail_count": 197
   },
   {
    "sid": "cerebras",
    "name": "Cerebras",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9821,7 +10068,7 @@
    "region": "global",
    "last_ok": "2026-12-21T06:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 3
+   "fail_count": 4
   },
   {
    "sid": "google-ai",
@@ -9829,15 +10076,15 @@
    "type": "api",
    "region": "global",
    "last_ok": "2026-12-22T00:00:57Z",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>",
+   "fail_count": 1
   },
   {
    "sid": "mistral",
    "name": "Mistral AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9846,7 +10093,7 @@
    "name": "Cloudflare Workers AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9855,7 +10102,7 @@
    "name": "NVIDIA NIM",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9866,14 +10113,14 @@
    "region": "global",
    "last_ok": "2026-11-30T18:00:57Z",
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "fail_count": 85
+   "fail_count": 86
   },
   {
    "sid": "windsurf",
    "name": "Windsurf",
    "type": "harness",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9882,7 +10129,7 @@
    "name": "Gemini CLI",
    "type": "harness",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9891,7 +10138,7 @@
    "name": "Qwen Code",
    "type": "harness",
    "region": "cn",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9902,14 +10149,14 @@
    "region": "global",
    "last_ok": "2026-12-18T18:00:58Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 13
+   "fail_count": 14
   },
   {
    "sid": "manus",
    "name": "Manus",
    "type": "agent",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9918,7 +10165,7 @@
    "name": "Dify",
    "type": "agent",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9927,7 +10174,7 @@
    "name": "Modal",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9938,7 +10185,7 @@
    "region": "global",
    "last_ok": "2026-11-04T12:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 190
+   "fail_count": 191
   },
   {
    "sid": "vast",
@@ -9947,7 +10194,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 196
+   "fail_count": 197
   },
   {
    "sid": "lambda",
@@ -9956,7 +10203,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 196
+   "fail_count": 197
   },
   {
    "sid": "colab",
@@ -9965,14 +10212,14 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 196
+   "fail_count": 197
   },
   {
    "sid": "kaggle",
    "name": "Kaggle Notebooks",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9981,7 +10228,7 @@
    "name": "GitHub Student Pack",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9990,7 +10237,7 @@
    "name": "Google for Startups Cloud",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -9999,7 +10246,7 @@
    "name": "AWS Activate",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10008,7 +10255,7 @@
    "name": "Azure for Students",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-22T00:00:57Z",
+   "last_ok": "2026-12-22T06:00:57Z",
    "last_error": null,
    "fail_count": 0
   }
