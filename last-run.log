@@ -3,21 +3,21 @@ OK   siliconflow        3 snippets
 OK   bigmodel           3 snippets
 OK   aliyun-bailian     2 snippets
 OK   volcengine         3 snippets
-OK   openrouter         2 snippets
+OK   openrouter         1 snippets
 FAIL groq               ValueError: no candidate lines
-OK   cerebras           1 snippets
+FAIL cerebras           URLError: <urlopen error _ssl.c:999: The handshake operation timed out>
 FAIL together           ValueError: no candidate lines
-FAIL google-ai          TimeoutError: The read operation timed out
-FAIL mistral            TimeoutError: The read operation timed out
+OK   google-ai          3 snippets
+OK   mistral            1 snippets
 OK   cloudflare-ai      1 snippets
-OK   nvidia-nim         2 snippets
+OK   nvidia-nim         1 snippets
 FAIL cursor             HTTPError: HTTP Error 403: Forbidden
-OK   windsurf           2 snippets
+OK   windsurf           1 snippets
 OK   gemini-cli         1 snippets
 OK   qwen-code          1 snippets
 FAIL openhands          ValueError: no candidate lines
 FAIL manus              ValueError: no candidate lines
-OK   dify               1 snippets
+OK   dify               3 snippets
 OK   modal              3 snippets
 FAIL runpod             ValueError: no candidate lines
 FAIL vast               ValueError: no candidate lines
@@ -29,4 +29,4 @@ OK   gcp-startup        3 snippets
 OK   aws-activate       3 snippets
 OK   azure-students     3 snippets
 
-26 ok / 4 fail → 772 offers → docs/data.json
+26 ok / 4 fail → 786 offers → docs/data.json
