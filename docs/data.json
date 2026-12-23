@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:00:58Z",
+ "generated_at": "2026-12-23T18:00:57Z",
  "ok": 26,
  "fail": 4,
  "offers": [
@@ -1405,7 +1405,7 @@
    "last_seen": "2026-12-09T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1418,7 +1418,7 @@
    "last_seen": "2026-12-10T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1431,7 +1431,7 @@
    "last_seen": "2026-12-22T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1444,7 +1444,7 @@
    "last_seen": "2026-12-15T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1457,7 +1457,7 @@
    "last_seen": "2026-12-11T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1470,7 +1470,7 @@
    "last_seen": "2026-12-09T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1483,7 +1483,7 @@
    "last_seen": "2026-12-09T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1496,7 +1496,7 @@
    "last_seen": "2026-12-09T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1509,7 +1509,7 @@
    "last_seen": "2026-12-10T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1522,7 +1522,7 @@
    "last_seen": "2026-12-10T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1535,7 +1535,7 @@
    "last_seen": "2026-12-10T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1548,7 +1548,7 @@
    "last_seen": "2026-12-11T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1561,7 +1561,7 @@
    "last_seen": "2026-12-11T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1574,7 +1574,7 @@
    "last_seen": "2026-12-11T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1587,7 +1587,7 @@
    "last_seen": "2026-12-12T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1600,7 +1600,7 @@
    "last_seen": "2026-12-12T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1613,7 +1613,7 @@
    "last_seen": "2026-12-12T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1626,7 +1626,7 @@
    "last_seen": "2026-12-12T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1639,7 +1639,7 @@
    "last_seen": "2026-12-13T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1652,7 +1652,7 @@
    "last_seen": "2026-12-13T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1665,7 +1665,7 @@
    "last_seen": "2026-12-13T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1678,7 +1678,7 @@
    "last_seen": "2026-12-13T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1691,7 +1691,7 @@
    "last_seen": "2026-12-14T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1704,7 +1704,7 @@
    "last_seen": "2026-12-14T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1717,7 +1717,7 @@
    "last_seen": "2026-12-14T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1730,7 +1730,7 @@
    "last_seen": "2026-12-15T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1743,7 +1743,7 @@
    "last_seen": "2026-12-15T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1756,7 +1756,7 @@
    "last_seen": "2026-12-15T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1769,7 +1769,7 @@
    "last_seen": "2026-12-15T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1782,7 +1782,7 @@
    "last_seen": "2026-12-16T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1795,7 +1795,7 @@
    "last_seen": "2026-12-16T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1808,7 +1808,7 @@
    "last_seen": "2026-12-16T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1821,7 +1821,7 @@
    "last_seen": "2026-12-16T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1834,7 +1834,7 @@
    "last_seen": "2026-12-17T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1847,7 +1847,7 @@
    "last_seen": "2026-12-17T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1860,7 +1860,7 @@
    "last_seen": "2026-12-17T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1873,7 +1873,7 @@
    "last_seen": "2026-12-17T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1886,7 +1886,7 @@
    "last_seen": "2026-12-18T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1899,7 +1899,7 @@
    "last_seen": "2026-12-18T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1912,7 +1912,7 @@
    "last_seen": "2026-12-18T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1925,7 +1925,7 @@
    "last_seen": "2026-12-18T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1938,7 +1938,7 @@
    "last_seen": "2026-12-19T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1951,7 +1951,7 @@
    "last_seen": "2026-12-19T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1964,7 +1964,7 @@
    "last_seen": "2026-12-19T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1977,7 +1977,7 @@
    "last_seen": "2026-12-19T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -1990,7 +1990,7 @@
    "last_seen": "2026-12-20T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2003,7 +2003,7 @@
    "last_seen": "2026-12-20T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2016,7 +2016,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2029,7 +2029,7 @@
    "last_seen": "2026-12-21T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2042,7 +2042,7 @@
    "last_seen": "2026-12-21T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2055,7 +2055,7 @@
    "last_seen": "2026-12-21T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2068,7 +2068,7 @@
    "last_seen": "2026-12-21T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2081,7 +2081,7 @@
    "last_seen": "2026-12-22T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2094,7 +2094,7 @@
    "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2107,7 +2107,7 @@
    "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2120,7 +2120,7 @@
    "last_seen": "2026-12-22T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2133,7 +2133,7 @@
    "last_seen": "2026-12-23T00:00:57Z",
    "status": "live",
    "is_new": true,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
   },
   {
    "sid": "cerebras",
@@ -2146,7 +2146,20 @@
    "last_seen": "2026-12-23T06:00:57Z",
    "status": "live",
    "is_new": true,
-   "source_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>"
+   "source_error": null
+  },
+  {
+   "sid": "cerebras",
+   "provider": "Cerebras",
+   "type": "api",
+   "region": "global",
+   "url": "https://www.cerebras.ai/pricing",
+   "text": "自助按量付费开发者档，新用户可获 5 美元免费额度起步｜Self-serve pay-as-you-go with free $5 credit to start ***",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
   },
   {
    "sid": "cloudflare-ai",
@@ -2942,6 +2955,19 @@
    "source_error": null
   },
   {
+   "sid": "cloudflare-ai",
+   "provider": "Cloudflare Workers AI",
+   "type": "api",
+   "region": "global",
+   "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "text": "Workers Free 计划每日含 10,000 Neurons 免费 Workers AI 额度，每日 00:00 UTC 重置｜10,000 Neurons per day",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "deepseek",
    "provider": "DeepSeek 开放平台",
    "type": "api",
@@ -2978,7 +3004,7 @@
    "last_seen": "2026-12-23T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "google-ai",
@@ -2991,7 +3017,7 @@
    "last_seen": "2026-12-23T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "google-ai",
@@ -3004,7 +3030,7 @@
    "last_seen": "2026-12-23T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "google-ai",
@@ -3017,7 +3043,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "google-ai",
@@ -3030,7 +3056,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3043,7 +3069,7 @@
    "last_seen": "2026-12-12T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3056,7 +3082,7 @@
    "last_seen": "2026-12-14T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3069,7 +3095,7 @@
    "last_seen": "2026-12-14T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3082,7 +3108,7 @@
    "last_seen": "2026-12-15T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3095,7 +3121,7 @@
    "last_seen": "2026-12-15T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3108,7 +3134,7 @@
    "last_seen": "2026-12-15T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3121,7 +3147,7 @@
    "last_seen": "2026-12-16T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3134,7 +3160,7 @@
    "last_seen": "2026-12-16T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3147,7 +3173,7 @@
    "last_seen": "2026-12-16T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3160,7 +3186,7 @@
    "last_seen": "2026-12-16T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3173,7 +3199,7 @@
    "last_seen": "2026-12-16T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3186,7 +3212,7 @@
    "last_seen": "2026-12-17T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3199,7 +3225,7 @@
    "last_seen": "2026-12-17T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3212,7 +3238,7 @@
    "last_seen": "2026-12-17T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3225,7 +3251,7 @@
    "last_seen": "2026-12-18T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3238,7 +3264,7 @@
    "last_seen": "2026-12-18T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3251,7 +3277,7 @@
    "last_seen": "2026-12-18T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3264,7 +3290,7 @@
    "last_seen": "2026-12-18T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3277,7 +3303,7 @@
    "last_seen": "2026-12-18T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3290,7 +3316,7 @@
    "last_seen": "2026-12-19T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3303,7 +3329,7 @@
    "last_seen": "2026-12-19T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3316,7 +3342,7 @@
    "last_seen": "2026-12-19T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3329,7 +3355,7 @@
    "last_seen": "2026-12-20T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3342,7 +3368,7 @@
    "last_seen": "2026-12-20T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3355,7 +3381,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3368,7 +3394,7 @@
    "last_seen": "2026-12-21T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3381,7 +3407,7 @@
    "last_seen": "2026-12-21T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3394,7 +3420,7 @@
    "last_seen": "2026-12-21T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3407,7 +3433,7 @@
    "last_seen": "2026-12-22T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3420,7 +3446,7 @@
    "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3433,7 +3459,7 @@
    "last_seen": "2026-12-23T12:00:58Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "nvidia-nim",
@@ -3508,7 +3534,7 @@
    "url": "https://build.nvidia.com/",
    "text": "build.nvidia.com 上所有模型均可免费用于原型开发｜All models on [build.nvidia.com](https://build.nvidia.com/) are free to prototype with.",
    "first_seen": "2026-11-27T12:00:58Z",
-   "last_seen": "2026-12-23T06:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -4502,6 +4528,19 @@
    "source_error": null
   },
   {
+   "sid": "nvidia-nim",
+   "provider": "NVIDIA NIM",
+   "type": "api",
+   "region": "global",
+   "url": "https://build.nvidia.com/",
+   "text": "免费档按速率限制运行：多数模型最高每分钟 40 次请求，无按 token 计费｜The free tier runs on rate limits - up to 40 requests per minute (RPM) for most models, with no per-token billing.",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "openrouter",
    "provider": "OpenRouter",
    "type": "api",
@@ -4588,6 +4627,19 @@
    "text": "促销活动：OpenRouter独家免费提供 Inworld 实时语音，DeepSeek、Gemma 4 等模型最高可享5折｜Free **[Inworld](https://openrouter.ai/provider/inworld)** Realtime Speech + up to 50% off DeepSeek, Gemma 4 & more. Exclusive on OpenRouter.",
    "first_seen": "2026-12-23T12:00:58Z",
    "last_seen": "2026-12-23T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "openrouter",
+   "provider": "OpenRouter",
+   "type": "api",
+   "region": "global",
+   "url": "https://openrouter.ai/models?max_price=0",
+   "text": "Inworld 实时语音免费开放，DeepSeek、Gemma 4 等模型限时最高 5 折，OpenRouter 独家｜Free **[Inworld](https://openrouter.ai/provider/inworld)** Realtime Speech + up to 50% off DeepSeek, Gemma 4 & more. Exclusive on OpenRouter.",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": true,
    "source_error": null
@@ -5542,6 +5594,32 @@
    "source_error": null
   },
   {
+   "sid": "bigmodel",
+   "provider": "智谱 BigModel",
+   "type": "api",
+   "region": "cn",
+   "url": "https://open.bigmodel.cn/pricing",
+   "text": "免费文本模型 GLM-4.7-Flash（200K 上下文）：输入、输出、缓存全免费｜* 文本模型 GLM-4.7-Flash（200K上下文）：输入免费、输出免费、缓存免费",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "bigmodel",
+   "provider": "智谱 BigModel",
+   "type": "api",
+   "region": "cn",
+   "url": "https://open.bigmodel.cn/pricing",
+   "text": "免费视觉模型 GLM-4.6V-Flash：输入、输出、缓存全免费｜* 视觉模型 GLM-4.6V-Flash：输入免费、输出免费、缓存免费",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "volcengine",
    "provider": "火山方舟",
    "type": "api",
@@ -5562,7 +5640,7 @@
    "url": "https://www.volcengine.com/docs/82379/1099320",
    "text": "Managed Agents 首次开通即赠送免费额度包:30 小时 Agent 运行时 + 500 次 web_search 调用。​",
    "first_seen": "2026-11-13T12:00:57Z",
-   "last_seen": "2026-12-16T06:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -5575,7 +5653,7 @@
    "url": "https://www.volcengine.com/docs/82379/1099320",
    "text": "可在 费用中心 查看免费额度使用情况;请注意费用中心数据更新与实际调用存在小时级延迟。​",
    "first_seen": "2026-11-13T12:00:57Z",
-   "last_seen": "2026-12-12T06:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -6342,7 +6420,7 @@
    "url": "https://siliconflow.cn/pricing",
    "text": "输入 UTF-8 字节 每千字符（UTF-8） 免费",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-23T06:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -7578,6 +7656,19 @@
    "text": "免费GPU算力，每周配额30小时（视需求可能更高），每周重置｜You can use up to a quota limit per week of GPU. The quota resets weekly and is 30 hours or sometimes higher depending on demand and resources",
    "first_seen": "2026-12-23T12:00:58Z",
    "last_seen": "2026-12-23T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "kaggle",
+   "provider": "Kaggle Notebooks",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+   "text": "Kaggle Notebooks免费提供GPU算力，每周配额30小时（视需求与资源可能更高），每周重置｜You can use up to a quota limit per week of GPU. The quota resets weekly and is 30 hours or sometimes higher depending on demand and resources",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": true,
    "source_error": null
@@ -9039,6 +9130,45 @@
    "source_error": null
   },
   {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "Starter 套餐月费 $0，每月赠送 $30 计算额度（GPU/CPU/内存），最多 3 个席位｜Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month.",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "面向早期初创企业的免费计算额度，额度未写明，需申请｜Early-stage startups can get free compute credits on Modal.",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "研究生、实验室与研究人员可申请最高 $10k 免费计算额度｜Graduate students, labs, and researchers can get up to $10k free compute credits on Modal.",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "gemini-cli",
    "provider": "Gemini CLI",
    "type": "harness",
@@ -9046,7 +9176,7 @@
    "url": "https://github.com/google-gemini/gemini-cli",
    "text": "No free tier or Google AI plans: Free individual access and Google AI Pro / Ultra (Google One) moved to Antigravity CLI on June 18, 2026 ( transition post ).",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-23T12:00:58Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9884,6 +10014,19 @@
    "source_error": null
   },
   {
+   "sid": "windsurf",
+   "provider": "Windsurf",
+   "type": "harness",
+   "region": "global",
+   "url": "https://windsurf.com/pricing",
+   "text": "Free 套餐每月 $0：包含少量 Agent 编码额度、可用模型有限，以及不限量的行内编辑与 Tab 补全。｜What is included in the Free plan? The Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions.",
+   "first_seen": "2026-12-23T18:00:57Z",
+   "last_seen": "2026-12-23T18:00:57Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "aws-activate",
    "provider": "AWS Activate",
    "type": "student",
@@ -9904,7 +10047,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "$1,000 in Azure credits instantly—no application required",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-23T12:00:58Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9917,7 +10060,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Unlock up to $5,000 in total credits with business verification",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-23T12:00:58Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9930,7 +10073,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Credits valid for 90 days (initial) and 180 days (post-verification)",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-23T12:00:58Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10151,7 +10294,7 @@
    "url": "https://education.github.com/pack",
    "text": "$50 in MongoDB Atlas Credits, plus access to MongoDB Compass and MongoDB University including free certification valued at $150.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-23T12:00:58Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10164,7 +10307,7 @@
    "url": "https://education.github.com/pack",
    "text": "Get $25 in Stripe credits to offset fees on products including Stripe Payments, Billing, and more.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-23T12:00:58Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10177,7 +10320,7 @@
    "url": "https://education.github.com/pack",
    "text": "Free 6-month trial while you are a student.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-23T12:00:58Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10190,7 +10333,7 @@
    "url": "https://cloud.google.com/startup",
    "text": "获享 $300 赠金以及 20 多种提供“始终免费”用量的产品。",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-23T12:00:58Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10203,7 +10346,7 @@
    "url": "https://cloud.google.com/startup",
    "text": "AI 赋能的云原生数据迁移服务，可免费使用。",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-23T12:00:58Z",
+   "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10228,7 +10371,7 @@
    "name": "DeepSeek 开放平台",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10237,7 +10380,7 @@
    "name": "硅基流动 SiliconFlow",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10246,7 +10389,7 @@
    "name": "智谱 BigModel",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10255,7 +10398,7 @@
    "name": "阿里云百炼",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10264,7 +10407,7 @@
    "name": "火山方舟",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10273,7 +10416,7 @@
    "name": "OpenRouter",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10284,16 +10427,16 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 202
+   "fail_count": 203
   },
   {
    "sid": "cerebras",
    "name": "Cerebras",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-23T06:00:57Z",
-   "last_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>",
-   "fail_count": 1
+   "last_ok": "2026-12-23T18:00:57Z",
+   "last_error": null,
+   "fail_count": 0
   },
   {
    "sid": "together",
@@ -10302,7 +10445,7 @@
    "region": "global",
    "last_ok": "2026-12-21T06:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 9
+   "fail_count": 10
   },
   {
    "sid": "google-ai",
@@ -10310,8 +10453,8 @@
    "type": "api",
    "region": "global",
    "last_ok": "2026-12-23T12:00:58Z",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "ValueError: no candidate lines",
+   "fail_count": 1
   },
   {
    "sid": "mistral",
@@ -10319,15 +10462,15 @@
    "type": "api",
    "region": "global",
    "last_ok": "2026-12-23T12:00:58Z",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "ValueError: no candidate lines",
+   "fail_count": 1
   },
   {
    "sid": "cloudflare-ai",
    "name": "Cloudflare Workers AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10336,7 +10479,7 @@
    "name": "NVIDIA NIM",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10347,14 +10490,14 @@
    "region": "global",
    "last_ok": "2026-11-30T18:00:57Z",
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "fail_count": 91
+   "fail_count": 92
   },
   {
    "sid": "windsurf",
    "name": "Windsurf",
    "type": "harness",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10363,7 +10506,7 @@
    "name": "Gemini CLI",
    "type": "harness",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10372,7 +10515,7 @@
    "name": "Qwen Code",
    "type": "harness",
    "region": "cn",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10383,7 +10526,7 @@
    "region": "global",
    "last_ok": "2026-12-22T12:00:58Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 4
+   "fail_count": 5
   },
   {
    "sid": "manus",
@@ -10392,14 +10535,14 @@
    "region": "global",
    "last_ok": "2026-12-22T06:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 5
+   "fail_count": 6
   },
   {
    "sid": "dify",
    "name": "Dify",
    "type": "agent",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10408,7 +10551,7 @@
    "name": "Modal",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10419,7 +10562,7 @@
    "region": "global",
    "last_ok": "2026-11-04T12:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 196
+   "fail_count": 197
   },
   {
    "sid": "vast",
@@ -10428,7 +10571,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 202
+   "fail_count": 203
   },
   {
    "sid": "lambda",
@@ -10437,7 +10580,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 202
+   "fail_count": 203
   },
   {
    "sid": "colab",
@@ -10446,14 +10589,14 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 202
+   "fail_count": 203
   },
   {
    "sid": "kaggle",
    "name": "Kaggle Notebooks",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10462,7 +10605,7 @@
    "name": "GitHub Student Pack",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10471,7 +10614,7 @@
    "name": "Google for Startups Cloud",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10480,7 +10623,7 @@
    "name": "AWS Activate",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10489,7 +10632,7 @@
    "name": "Azure for Students",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-23T12:00:58Z",
+   "last_ok": "2026-12-23T18:00:57Z",
    "last_error": null,
    "fail_count": 0
   }
