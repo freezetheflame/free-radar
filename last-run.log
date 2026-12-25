@@ -1,23 +1,23 @@
-FAIL deepseek           RemoteDisconnected: Remote end closed connection without response
+OK   deepseek           1 snippets
 OK   siliconflow        3 snippets
 OK   bigmodel           3 snippets
 OK   aliyun-bailian     2 snippets
-OK   volcengine         1 snippets
+OK   volcengine         3 snippets
 OK   openrouter         1 snippets
-FAIL groq               TimeoutError: The read operation timed out
+FAIL groq               ValueError: no candidate lines
 OK   cerebras           1 snippets
 FAIL together           ValueError: no candidate lines
-FAIL google-ai          ValueError: no candidate lines
+FAIL google-ai          URLError: <urlopen error [Errno 101] Network is unreachable>
 OK   mistral            1 snippets
 OK   cloudflare-ai      1 snippets
-OK   nvidia-nim         2 snippets
+OK   nvidia-nim         1 snippets
 FAIL cursor             HTTPError: HTTP Error 403: Forbidden
 OK   windsurf           2 snippets
 OK   gemini-cli         1 snippets
 OK   qwen-code          1 snippets
-OK   openhands          1 snippets
+FAIL openhands          ValueError: no candidate lines
 FAIL manus              ValueError: no candidate lines
-OK   dify               1 snippets
+OK   dify               3 snippets
 OK   modal              3 snippets
 FAIL runpod             ValueError: no candidate lines
 FAIL vast               ValueError: no candidate lines
@@ -26,7 +26,7 @@ FAIL colab              ValueError: no candidate lines
 OK   kaggle             1 snippets
 OK   github-student     3 snippets
 OK   gcp-startup        3 snippets
-OK   aws-activate       3 snippets
+OK   aws-activate       2 snippets
 OK   azure-students     3 snippets
 
-26 ok / 4 fail → 833 offers → docs/data.json
+26 ok / 4 fail → 850 offers → docs/data.json
