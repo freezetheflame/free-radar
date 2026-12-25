@@ -8,16 +8,16 @@ FAIL groq               ValueError: no candidate lines
 OK   cerebras           1 snippets
 FAIL together           ValueError: no candidate lines
 FAIL google-ai          ValueError: no candidate lines
-OK   mistral            1 snippets
-OK   cloudflare-ai      2 snippets
+FAIL mistral            ValueError: no candidate lines
+OK   cloudflare-ai      1 snippets
 OK   nvidia-nim         1 snippets
 FAIL cursor             HTTPError: HTTP Error 403: Forbidden
 OK   windsurf           2 snippets
 OK   gemini-cli         1 snippets
 OK   qwen-code          1 snippets
-OK   openhands          1 snippets
-FAIL manus              ValueError: no candidate lines
-OK   dify               1 snippets
+FAIL openhands          ValueError: no candidate lines
+OK   manus              1 snippets
+OK   dify               3 snippets
 OK   modal              3 snippets
 FAIL runpod             ValueError: no candidate lines
 FAIL vast               ValueError: no candidate lines
@@ -26,7 +26,7 @@ FAIL colab              ValueError: no candidate lines
 OK   kaggle             1 snippets
 OK   github-student     3 snippets
 OK   gcp-startup        3 snippets
-OK   aws-activate       2 snippets
+OK   aws-activate       3 snippets
 OK   azure-students     3 snippets
 
-26 ok / 4 fail → 830 offers → docs/data.json
+26 ok / 4 fail → 802 offers → docs/data.json
