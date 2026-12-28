@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:00:59Z",
+ "generated_at": "2026-12-28T12:00:58Z",
  "ok": 26,
  "fail": 4,
  "offers": [
@@ -2292,6 +2292,19 @@
    "source_error": null
   },
   {
+   "sid": "cerebras",
+   "provider": "Cerebras",
+   "type": "api",
+   "region": "global",
+   "url": "https://www.cerebras.ai/pricing",
+   "text": "新用户可自助开通按量付费，获赠 5 美元起始额度｜Self-serve pay-as-you-go with free $5 credit to start ***",
+   "first_seen": "2026-12-28T12:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "cloudflare-ai",
    "provider": "Cloudflare Workers AI",
    "type": "api",
@@ -3124,6 +3137,19 @@
    "source_error": null
   },
   {
+   "sid": "cloudflare-ai",
+   "provider": "Cloudflare Workers AI",
+   "type": "api",
+   "region": "global",
+   "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "text": "Workers Free（免费）计划包含 Workers AI，每日免费 10,000 Neurons，每日 00:00 UTC 重置；超出即报错。｜Workers Free\n10,000 Neurons per day\nN/A - Upgrade to Workers Paid",
+   "first_seen": "2026-12-28T12:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "deepseek",
    "provider": "DeepSeek 开放平台",
    "type": "api",
@@ -3134,7 +3160,7 @@
    "last_seen": "2026-12-17T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "deepseek",
@@ -3147,7 +3173,7 @@
    "last_seen": "2026-12-24T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "deepseek",
@@ -3160,7 +3186,7 @@
    "last_seen": "2026-12-27T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "deepseek",
@@ -3173,7 +3199,7 @@
    "last_seen": "2026-12-27T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "google-ai",
@@ -3769,6 +3795,19 @@
    "text": "存在免费档 Free；Pro 额度更高，如图像生成最高为免费档的 40 倍｜Pro has higher ceilings compared to Free (e.g. up to 40x more image generations).",
    "first_seen": "2026-12-28T06:00:59Z",
    "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "mistral",
+   "provider": "Mistral AI",
+   "type": "api",
+   "region": "global",
+   "url": "https://mistral.ai/pricing",
+   "text": "Vibe 提供免费档：可体验基础功能，但消息、网页搜索、编码会话和图像生成均有限量。｜Pro has higher ceilings compared to Free (e.g. up to 40x more image generations).",
+   "first_seen": "2026-12-28T12:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": true,
    "source_error": null
@@ -4905,6 +4944,32 @@
    "source_error": null
   },
   {
+   "sid": "nvidia-nim",
+   "provider": "NVIDIA NIM",
+   "type": "api",
+   "region": "global",
+   "url": "https://build.nvidia.com/",
+   "text": "build.nvidia.com 上所有模型免费原型使用，免费层限速约40 RPM，无按token计费｜All models on [build.nvidia.com](https://build.nvidia.com/) are free to prototype with.",
+   "first_seen": "2026-12-28T12:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "nvidia-nim",
+   "provider": "NVIDIA NIM",
+   "type": "api",
+   "region": "global",
+   "url": "https://build.nvidia.com/",
+   "text": "免费层按速率限制运行，多数模型上限40请求/分钟，无token计费｜The free tier runs on rate limits - up to 40 requests per minute (RPM) for most models, with no per-token billing.",
+   "first_seen": "2026-12-28T12:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "openrouter",
    "provider": "OpenRouter",
    "type": "api",
@@ -5217,6 +5282,19 @@
    "source_error": null
   },
   {
+   "sid": "openrouter",
+   "provider": "OpenRouter",
+   "type": "api",
+   "region": "global",
+   "url": "https://openrouter.ai/models?max_price=0",
+   "text": "Inworld Realtime Speech 免费使用，DeepSeek、Gemma 4 等模型最高 5 折，OpenRouter 独家｜Realtime Speech + up to 50% off DeepSeek, Gemma 4 & more. Exclusive on OpenRouter.",
+   "first_seen": "2026-12-28T12:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "bigmodel",
    "provider": "智谱 BigModel",
    "type": "api",
@@ -5290,6 +5368,32 @@
    "text": "[免费试用](https://open.bigmodel.cn/trialcenter/modeltrial)",
    "first_seen": "2026-11-13T00:00:57Z",
    "last_seen": "2026-12-21T06:00:57Z",
+   "status": "live",
+   "is_new": false,
+   "source_error": null
+  },
+  {
+   "sid": "bigmodel",
+   "provider": "智谱 BigModel",
+   "type": "api",
+   "region": "cn",
+   "url": "https://open.bigmodel.cn/pricing",
+   "text": "文本模型 GLM-4.7-Flash（200K 上下文）输入、输出、缓存全部免费｜文本模型 GLM-4.7-Flash（200K上下文）：输入免费、输出免费、缓存免费",
+   "first_seen": "2026-11-13T06:00:57Z",
+   "last_seen": "2026-12-28T12:00:58Z",
+   "status": "live",
+   "is_new": false,
+   "source_error": null
+  },
+  {
+   "sid": "bigmodel",
+   "provider": "智谱 BigModel",
+   "type": "api",
+   "region": "cn",
+   "url": "https://open.bigmodel.cn/pricing",
+   "text": "视觉模型 GLM-4.6V-Flash 输入、输出、缓存全部免费｜视觉模型 GLM-4.6V-Flash：输入免费、输出免费、缓存免费",
+   "first_seen": "2026-11-13T06:00:57Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -6816,6 +6920,32 @@
    "source_error": null
   },
   {
+   "sid": "volcengine",
+   "provider": "火山方舟",
+   "type": "api",
+   "region": "cn",
+   "url": "https://www.volcengine.com/docs/82379/1099320",
+   "text": "Managed Agents 首次开通送免费额度包：30 小时运行时长加 500 次 web_search 调用，每账号限一次，有效期 2 年｜Managed Agents 首次开通即赠送免费额度包: 30 小时 Agent 运行时 + 500 次 web_search 调用 。",
+   "first_seen": "2026-12-28T12:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "volcengine",
+   "provider": "火山方舟",
+   "type": "api",
+   "region": "cn",
+   "url": "https://www.volcengine.com/docs/82379/1099320",
+   "text": "联网内容插件实时搜索每月免费 20K 次调用额度｜实时搜索互联网公开域内容，每月提供 20K 次免费额度。",
+   "first_seen": "2026-12-28T12:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "siliconflow",
    "provider": "硅基流动 SiliconFlow",
    "type": "api",
@@ -7323,6 +7453,19 @@
    "source_error": null
   },
   {
+   "sid": "siliconflow",
+   "provider": "硅基流动 SiliconFlow",
+   "type": "api",
+   "region": "cn",
+   "url": "https://siliconflow.cn/pricing",
+   "text": "平台多个模型免费，覆盖对话翻译、向量重排、图像语音等场景｜免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。",
+   "first_seen": "2026-12-28T12:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "kaggle",
    "provider": "Kaggle Notebooks",
    "type": "gpu",
@@ -7333,7 +7476,7 @@
    "last_seen": "2026-12-27T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7346,7 +7489,7 @@
    "last_seen": "2026-12-14T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7359,7 +7502,7 @@
    "last_seen": "2026-12-14T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7372,7 +7515,7 @@
    "last_seen": "2026-12-14T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7385,7 +7528,7 @@
    "last_seen": "2026-12-15T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7398,7 +7541,7 @@
    "last_seen": "2026-12-15T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7411,7 +7554,7 @@
    "last_seen": "2026-12-15T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7424,7 +7567,7 @@
    "last_seen": "2026-12-15T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7437,7 +7580,7 @@
    "last_seen": "2026-12-15T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7450,7 +7593,7 @@
    "last_seen": "2026-12-16T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7463,7 +7606,7 @@
    "last_seen": "2026-12-16T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7476,7 +7619,7 @@
    "last_seen": "2026-12-16T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7489,7 +7632,7 @@
    "last_seen": "2026-12-16T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7502,7 +7645,7 @@
    "last_seen": "2026-12-17T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7515,7 +7658,7 @@
    "last_seen": "2026-12-17T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7528,7 +7671,7 @@
    "last_seen": "2026-12-17T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7541,7 +7684,7 @@
    "last_seen": "2026-12-17T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7554,7 +7697,7 @@
    "last_seen": "2026-12-18T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7567,7 +7710,7 @@
    "last_seen": "2026-12-18T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7580,7 +7723,7 @@
    "last_seen": "2026-12-18T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7593,7 +7736,7 @@
    "last_seen": "2026-12-19T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7606,7 +7749,7 @@
    "last_seen": "2026-12-19T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7619,7 +7762,7 @@
    "last_seen": "2026-12-19T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7632,7 +7775,7 @@
    "last_seen": "2026-12-19T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7645,7 +7788,7 @@
    "last_seen": "2026-12-19T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7658,7 +7801,7 @@
    "last_seen": "2026-12-20T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7671,7 +7814,7 @@
    "last_seen": "2026-12-20T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7684,7 +7827,7 @@
    "last_seen": "2026-12-20T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7697,7 +7840,7 @@
    "last_seen": "2026-12-20T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7710,7 +7853,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7723,7 +7866,7 @@
    "last_seen": "2026-12-21T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7736,7 +7879,7 @@
    "last_seen": "2026-12-21T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7749,7 +7892,7 @@
    "last_seen": "2026-12-21T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7762,7 +7905,7 @@
    "last_seen": "2026-12-21T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7775,7 +7918,7 @@
    "last_seen": "2026-12-21T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7788,7 +7931,7 @@
    "last_seen": "2026-12-22T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7801,7 +7944,7 @@
    "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7814,7 +7957,7 @@
    "last_seen": "2026-12-22T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7827,7 +7970,7 @@
    "last_seen": "2026-12-23T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7840,7 +7983,7 @@
    "last_seen": "2026-12-23T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7853,7 +7996,7 @@
    "last_seen": "2026-12-23T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7866,7 +8009,7 @@
    "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7879,7 +8022,7 @@
    "last_seen": "2026-12-24T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7892,7 +8035,7 @@
    "last_seen": "2026-12-24T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7905,7 +8048,7 @@
    "last_seen": "2026-12-24T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7918,7 +8061,7 @@
    "last_seen": "2026-12-24T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7931,7 +8074,7 @@
    "last_seen": "2026-12-25T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7944,7 +8087,7 @@
    "last_seen": "2026-12-25T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7957,7 +8100,7 @@
    "last_seen": "2026-12-25T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7970,7 +8113,7 @@
    "last_seen": "2026-12-25T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7983,7 +8126,7 @@
    "last_seen": "2026-12-26T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -7996,7 +8139,7 @@
    "last_seen": "2026-12-26T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -8009,7 +8152,7 @@
    "last_seen": "2026-12-26T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -8022,7 +8165,7 @@
    "last_seen": "2026-12-26T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -8035,7 +8178,7 @@
    "last_seen": "2026-12-27T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -8048,7 +8191,7 @@
    "last_seen": "2026-12-27T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -8061,7 +8204,7 @@
    "last_seen": "2026-12-27T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -8074,7 +8217,7 @@
    "last_seen": "2026-12-27T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -8087,7 +8230,7 @@
    "last_seen": "2026-12-28T00:00:58Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "kaggle",
@@ -8100,7 +8243,7 @@
    "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "sid": "modal",
@@ -8149,7 +8292,7 @@
    "url": "https://modal.com/pricing",
    "text": "早期创业公司可申请 Modal 免费计算额度｜Early-stage startups can get free compute credits on Modal.",
    "first_seen": "2026-11-13T12:00:57Z",
-   "last_seen": "2026-12-27T00:00:57Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9241,7 +9384,7 @@
    "url": "https://modal.com/pricing",
    "text": "Volumes 存储每月含 1 TiB 免费额度，超出按 $0.09/GiB/月计费｜Volumes $0.09 / GiB / mo *includes 1 TiB / mo free",
    "first_seen": "2026-12-24T18:00:57Z",
-   "last_seen": "2026-12-24T18:00:57Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9585,6 +9728,19 @@
    "source_error": null
   },
   {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "Starter 免费档：$0/月含每月 $30 计算额度（GPU/CPU/内存），最多 3 席位｜Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month.",
+   "first_seen": "2026-12-28T12:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "gemini-cli",
    "provider": "Gemini CLI",
    "type": "harness",
@@ -9592,7 +9748,7 @@
    "url": "https://github.com/google-gemini/gemini-cli",
    "text": "No free tier or Google AI plans: Free individual access and Google AI Pro / Ultra (Google One) moved to Antigravity CLI on June 18, 2026 ( transition post ).",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9644,7 +9800,7 @@
    "url": "https://windsurf.com/pricing",
    "text": "Free $0/month Download",
    "first_seen": "2026-11-24T12:00:57Z",
-   "last_seen": "2026-12-27T18:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10255,7 +10411,7 @@
    "url": "https://windsurf.com/pricing",
    "text": "View offer $200 Cloud credit for 30 days Access to Devin Bots",
    "first_seen": "2026-12-24T06:00:58Z",
-   "last_seen": "2026-12-27T18:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10645,7 +10801,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "$1,000 in Azure credits instantly—no application required",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10658,7 +10814,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Unlock up to $5,000 in total credits with business verification",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10671,7 +10827,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Credits valid for 90 days (initial) and 180 days (post-verification)",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10892,7 +11048,7 @@
    "url": "https://education.github.com/pack",
    "text": "$50 in MongoDB Atlas Credits, plus access to MongoDB Compass and MongoDB University including free certification valued at $150.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10905,7 +11061,7 @@
    "url": "https://education.github.com/pack",
    "text": "Get $25 in Stripe credits to offset fees on products including Stripe Payments, Billing, and more.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10918,7 +11074,7 @@
    "url": "https://education.github.com/pack",
    "text": "Free 6-month trial while you are a student.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10931,7 +11087,7 @@
    "url": "https://cloud.google.com/startup",
    "text": "获享 $300 赠金以及 20 多种提供“始终免费”用量的产品。",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10944,7 +11100,7 @@
    "url": "https://cloud.google.com/startup",
    "text": "AI 赋能的云原生数据迁移服务，可免费使用。",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10969,16 +11125,16 @@
    "name": "DeepSeek 开放平台",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-28T00:00:58Z",
-   "last_error": "ValueError: no candidate lines",
-   "fail_count": 1
+   "last_ok": "2026-12-28T12:00:58Z",
+   "last_error": null,
+   "fail_count": 0
   },
   {
    "sid": "siliconflow",
    "name": "硅基流动 SiliconFlow",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10987,7 +11143,7 @@
    "name": "智谱 BigModel",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10996,7 +11152,7 @@
    "name": "阿里云百炼",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11005,7 +11161,7 @@
    "name": "火山方舟",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11014,7 +11170,7 @@
    "name": "OpenRouter",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11025,14 +11181,14 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 221
+   "fail_count": 222
   },
   {
    "sid": "cerebras",
    "name": "Cerebras",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11042,8 +11198,8 @@
    "type": "api",
    "region": "global",
    "last_ok": "2026-12-21T06:00:57Z",
-   "last_error": "ValueError: no candidate lines",
-   "fail_count": 28
+   "last_error": "TimeoutError: The read operation timed out",
+   "fail_count": 29
   },
   {
    "sid": "google-ai",
@@ -11052,14 +11208,14 @@
    "region": "global",
    "last_ok": "2026-12-26T18:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 6
+   "fail_count": 7
   },
   {
    "sid": "mistral",
    "name": "Mistral AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11068,7 +11224,7 @@
    "name": "Cloudflare Workers AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11077,7 +11233,7 @@
    "name": "NVIDIA NIM",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11087,15 +11243,15 @@
    "type": "harness",
    "region": "global",
    "last_ok": "2026-11-30T18:00:57Z",
-   "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "fail_count": 110
+   "last_error": "URLError: <urlopen error _ssl.c:999: The handshake operation timed out>",
+   "fail_count": 111
   },
   {
    "sid": "windsurf",
    "name": "Windsurf",
    "type": "harness",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11104,7 +11260,7 @@
    "name": "Gemini CLI",
    "type": "harness",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11113,7 +11269,7 @@
    "name": "Qwen Code",
    "type": "harness",
    "region": "cn",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11124,7 +11280,7 @@
    "region": "global",
    "last_ok": "2026-12-25T12:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 11
+   "fail_count": 12
   },
   {
    "sid": "manus",
@@ -11133,14 +11289,14 @@
    "region": "global",
    "last_ok": "2026-12-27T06:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 4
+   "fail_count": 5
   },
   {
    "sid": "dify",
    "name": "Dify",
    "type": "agent",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11149,7 +11305,7 @@
    "name": "Modal",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11160,7 +11316,7 @@
    "region": "global",
    "last_ok": "2026-11-04T12:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 215
+   "fail_count": 216
   },
   {
    "sid": "vast",
@@ -11169,7 +11325,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 221
+   "fail_count": 222
   },
   {
    "sid": "lambda",
@@ -11178,7 +11334,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 221
+   "fail_count": 222
   },
   {
    "sid": "colab",
@@ -11187,7 +11343,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 221
+   "fail_count": 222
   },
   {
    "sid": "kaggle",
@@ -11195,15 +11351,15 @@
    "type": "gpu",
    "region": "global",
    "last_ok": "2026-12-28T06:00:59Z",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "HTTPError: HTTP Error 403: Forbidden",
+   "fail_count": 1
   },
   {
    "sid": "github-student",
    "name": "GitHub Student Pack",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11212,7 +11368,7 @@
    "name": "Google for Startups Cloud",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11221,7 +11377,7 @@
    "name": "AWS Activate",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11230,7 +11386,7 @@
    "name": "Azure for Students",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-28T06:00:59Z",
+   "last_ok": "2026-12-28T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   }
