@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T00:00:58Z",
+ "generated_at": "2026-12-28T06:00:59Z",
  "ok": 26,
  "fail": 4,
  "offers": [
@@ -1174,6 +1174,45 @@
    "source_error": null
   },
   {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "Dify Cloud 免费沙盒：每月500次应用运行、一次性赠送200个AI点数（基础模型）、5个应用、1名成员、50个知识文档｜500 app runs / month Includes 500 app runs per workspace per month. Each app execution counts as one run when it starts. Runs are shared across your workspace.",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "沙盒赠送一次性200 AI credits，用完可用自备API key；凭据使用量随模型而异｜200 AI credits total (basic models) Use your one-time AI credits to run supported basic models. Credit usage varies by model.",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "社区版永久免费：开源可自托管，含公共仓库全部核心功能、单工作区，面向开源爱好者与非商业项目｜For open-source enthusiasts, individual developers, and non-commercial projects.\nGet Started Free Features:\nAll Core Features Released Under the Public Repository",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "manus",
    "provider": "Manus",
    "type": "agent",
@@ -2240,6 +2279,19 @@
    "source_error": null
   },
   {
+   "sid": "cerebras",
+   "provider": "Cerebras",
+   "type": "api",
+   "region": "global",
+   "url": "https://www.cerebras.ai/pricing",
+   "text": "开发者自助注册即可获得 $5 免费起始额度，按量付费｜Self-serve pay-as-you-go with free $5 credit to start ***",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "cloudflare-ai",
    "provider": "Cloudflare Workers AI",
    "type": "api",
@@ -3059,6 +3111,19 @@
    "source_error": null
   },
   {
+   "sid": "cloudflare-ai",
+   "provider": "Cloudflare Workers AI",
+   "type": "api",
+   "region": "global",
+   "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "text": "Workers 免费计划每天提供 10,000 Neurons 的免费额度；超出该额度后，操作将失败。｜10,000 Neurons per day",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "deepseek",
    "provider": "DeepSeek 开放平台",
    "type": "api",
@@ -3069,7 +3134,7 @@
    "last_seen": "2026-12-17T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "deepseek",
@@ -3082,7 +3147,7 @@
    "last_seen": "2026-12-24T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "deepseek",
@@ -3095,7 +3160,7 @@
    "last_seen": "2026-12-27T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "deepseek",
@@ -3108,7 +3173,7 @@
    "last_seen": "2026-12-27T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "google-ai",
@@ -3691,6 +3756,19 @@
    "text": "Vibe 免费档：消息、网页搜索、编码会话有限，含基础图像生成和100+连接器｜* Test out Vibe’s capabilities.\n* Access on web and mobile.\n* Limited messages and web searches.\n* Limited coding sessions.\n* Basic image generation and editing.\n* 100+ connectors.",
    "first_seen": "2026-12-28T00:00:58Z",
    "last_seen": "2026-12-28T00:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "mistral",
+   "provider": "Mistral AI",
+   "type": "api",
+   "region": "global",
+   "url": "https://mistral.ai/pricing",
+   "text": "存在免费档 Free；Pro 额度更高，如图像生成最高为免费档的 40 倍｜Pro has higher ceilings compared to Free (e.g. up to 40x more image generations).",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": true,
    "source_error": null
@@ -4814,6 +4892,19 @@
    "source_error": null
   },
   {
+   "sid": "nvidia-nim",
+   "provider": "NVIDIA NIM",
+   "type": "api",
+   "region": "global",
+   "url": "https://build.nvidia.com/",
+   "text": "免费档按速率限制，多数模型最高 40 RPM，无按 token 收费。｜The free tier runs on rate limits - up to 40 requests per minute (RPM) for most models, with no per-token billing.",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "openrouter",
    "provider": "OpenRouter",
    "type": "api",
@@ -5113,6 +5204,19 @@
    "source_error": null
   },
   {
+   "sid": "openrouter",
+   "provider": "OpenRouter",
+   "type": "api",
+   "region": "global",
+   "url": "https://openrouter.ai/models?max_price=0",
+   "text": "限时活动：Inworld 实时语音免费；DeepSeek、Gemma 4 等最高 5 折，仅在 OpenRouter 提供｜Free **[Inworld](https://openrouter.ai/provider/inworld)** Realtime Speech + up to 50% off DeepSeek, Gemma 4 & more. Exclusive on OpenRouter.",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "bigmodel",
    "provider": "智谱 BigModel",
    "type": "api",
@@ -5120,7 +5224,7 @@
    "url": "https://open.bigmodel.cn/pricing",
    "text": "以上均为API按量计费价格，缓存存储限时免费。",
    "first_seen": "2026-11-05T00:00:57Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -5133,7 +5237,7 @@
    "url": "https://open.bigmodel.cn/pricing",
    "text": "* 缓存存储：将上下文缓存起来，按“元/百万tokens/小时”计费，目前多数模型为限时免费。",
    "first_seen": "2026-11-05T00:00:57Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -5942,7 +6046,7 @@
    "last_seen": "2026-12-27T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -5955,7 +6059,7 @@
    "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -5968,7 +6072,7 @@
    "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -5981,7 +6085,7 @@
    "last_seen": "2026-12-27T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -5994,7 +6098,7 @@
    "last_seen": "2026-12-26T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6007,7 +6111,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6020,7 +6124,7 @@
    "last_seen": "2026-12-18T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6033,7 +6137,7 @@
    "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6046,7 +6150,7 @@
    "last_seen": "2026-12-20T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6059,7 +6163,20 @@
    "last_seen": "2026-12-19T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
+  },
+  {
+   "sid": "volcengine",
+   "provider": "火山方舟",
+   "type": "api",
+   "region": "cn",
+   "url": "https://www.volcengine.com/docs/82379/1099320",
+   "text": "联网内容插件每月赠送20K次实时搜索免费额度｜实时搜索互联网公开域内容，每月提供 20K 次免费额度。",
+   "first_seen": "2026-12-10T00:00:57Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": false,
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6072,7 +6189,7 @@
    "last_seen": "2026-12-18T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6085,7 +6202,7 @@
    "last_seen": "2026-12-14T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6098,7 +6215,7 @@
    "last_seen": "2026-12-14T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6111,7 +6228,7 @@
    "last_seen": "2026-12-14T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6124,7 +6241,7 @@
    "last_seen": "2026-12-16T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6137,7 +6254,7 @@
    "last_seen": "2026-12-16T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6150,7 +6267,7 @@
    "last_seen": "2026-12-15T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6163,7 +6280,7 @@
    "last_seen": "2026-12-15T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6176,7 +6293,7 @@
    "last_seen": "2026-12-16T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6189,7 +6306,7 @@
    "last_seen": "2026-12-16T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6202,7 +6319,7 @@
    "last_seen": "2026-12-17T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6215,7 +6332,7 @@
    "last_seen": "2026-12-17T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6228,7 +6345,7 @@
    "last_seen": "2026-12-17T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6241,7 +6358,7 @@
    "last_seen": "2026-12-17T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6254,7 +6371,7 @@
    "last_seen": "2026-12-17T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6267,7 +6384,7 @@
    "last_seen": "2026-12-17T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6280,7 +6397,7 @@
    "last_seen": "2026-12-18T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6293,7 +6410,7 @@
    "last_seen": "2026-12-18T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6306,7 +6423,7 @@
    "last_seen": "2026-12-18T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6319,7 +6436,7 @@
    "last_seen": "2026-12-19T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6332,7 +6449,7 @@
    "last_seen": "2026-12-19T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6345,7 +6462,7 @@
    "last_seen": "2026-12-25T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6358,7 +6475,7 @@
    "last_seen": "2026-12-19T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6371,7 +6488,7 @@
    "last_seen": "2026-12-20T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6384,7 +6501,7 @@
    "last_seen": "2026-12-20T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6397,7 +6514,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6410,7 +6527,7 @@
    "last_seen": "2026-12-21T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6423,7 +6540,7 @@
    "last_seen": "2026-12-21T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6436,7 +6553,7 @@
    "last_seen": "2026-12-22T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6449,7 +6566,7 @@
    "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6462,7 +6579,7 @@
    "last_seen": "2026-12-22T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6475,7 +6592,7 @@
    "last_seen": "2026-12-22T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6488,7 +6605,7 @@
    "last_seen": "2026-12-24T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6501,7 +6618,7 @@
    "last_seen": "2026-12-27T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6514,7 +6631,7 @@
    "last_seen": "2026-12-24T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6527,7 +6644,7 @@
    "last_seen": "2026-12-24T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6540,7 +6657,7 @@
    "last_seen": "2026-12-24T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6553,7 +6670,7 @@
    "last_seen": "2026-12-24T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6566,7 +6683,7 @@
    "last_seen": "2026-12-25T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6579,7 +6696,7 @@
    "last_seen": "2026-12-25T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6592,7 +6709,7 @@
    "last_seen": "2026-12-25T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6605,7 +6722,7 @@
    "last_seen": "2026-12-25T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6618,7 +6735,7 @@
    "last_seen": "2026-12-26T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6631,7 +6748,7 @@
    "last_seen": "2026-12-26T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6644,7 +6761,7 @@
    "last_seen": "2026-12-26T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6657,7 +6774,7 @@
    "last_seen": "2026-12-26T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6670,7 +6787,7 @@
    "last_seen": "2026-12-26T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6683,7 +6800,7 @@
    "last_seen": "2026-12-27T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6696,7 +6813,7 @@
    "last_seen": "2026-12-27T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "TimeoutError: The read operation timed out"
+   "source_error": null
   },
   {
    "sid": "siliconflow",
@@ -7175,6 +7292,32 @@
    "text": "平台长期提供多个免费模型：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、Kolors、SenseVoiceSmall 等｜免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。",
    "first_seen": "2026-12-28T00:00:58Z",
    "last_seen": "2026-12-28T00:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "siliconflow",
+   "provider": "硅基流动 SiliconFlow",
+   "type": "api",
+   "region": "cn",
+   "url": "https://siliconflow.cn/pricing",
+   "text": "平台提供多款永久免费模型：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall｜免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "siliconflow",
+   "provider": "硅基流动 SiliconFlow",
+   "type": "api",
+   "region": "cn",
+   "url": "https://siliconflow.cn/pricing",
+   "text": "SenseVoiceSmall 语音识别模型免费使用，按 UTF-8 字节的每千字符计费｜输入 UTF-8 字节 每千字符（UTF-8） 免费",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": true,
    "source_error": null
@@ -7942,6 +8085,19 @@
    "text": "Kaggle Notebooks 提供免费 GPU 算力，每周配额 30 小时（视需求与资源可更高），每周重置。｜You can use up to a quota limit per week of GPU. The quota resets weekly and is 30 hours or sometimes higher depending on demand and resources",
    "first_seen": "2026-12-28T00:00:58Z",
    "last_seen": "2026-12-28T00:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "kaggle",
+   "provider": "Kaggle Notebooks",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+   "text": "Kaggle Notebooks 提供免费 GPU 算力，每周配额 30 小时（按需求可能更高），配额每周重置。｜You can use up to a quota limit per week of GPU. The quota resets weekly and is 30 hours or sometimes higher depending on demand and resources",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": true,
    "source_error": null
@@ -9390,6 +9546,45 @@
    "source_error": null
   },
   {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "Starter 计划永久免费：$0/月，含 $30/月计算额度，最多 3 个席位｜Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month.",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "Starter 计划含 1 TiB/月免费网络出站流量｜Included network egress 1 TiB / month",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "存储卷每月含 1 TiB 免费额度｜Volumes include up to 1 TiB free.",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "gemini-cli",
    "provider": "Gemini CLI",
    "type": "harness",
@@ -9397,7 +9592,7 @@
    "url": "https://github.com/google-gemini/gemini-cli",
    "text": "No free tier or Google AI plans: Free individual access and Google AI Pro / Ultra (Google One) moved to Antigravity CLI on June 18, 2026 ( transition post ).",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10391,6 +10586,45 @@
    "source_error": null
   },
   {
+   "sid": "windsurf",
+   "provider": "Windsurf",
+   "type": "harness",
+   "region": "global",
+   "url": "https://windsurf.com/pricing",
+   "text": "永久免费档 $0/月：含轻量 agent 编码额度、有限模型、不限量 inline edits 与 Tab 补全｜The Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions.",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "windsurf",
+   "provider": "Windsurf",
+   "type": "harness",
+   "region": "global",
+   "url": "https://windsurf.com/pricing",
+   "text": "免费档无需信用卡，可自带 ChatGPT 计划（含 ChatGPT Free）使用 Devin｜Free with ChatGPT Free\n$0 · No card needed",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "windsurf",
+   "provider": "Windsurf",
+   "type": "harness",
+   "region": "global",
+   "url": "https://windsurf.com/pricing",
+   "text": "赠送 $200 云额度，30 天有效，需连接 GitHub 并使用标准 Linux 机器｜$200 Cloud credit for 30 days Access to Devin Bots\nRequires connected GitHub",
+   "first_seen": "2026-12-28T06:00:59Z",
+   "last_seen": "2026-12-28T06:00:59Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "aws-activate",
    "provider": "AWS Activate",
    "type": "student",
@@ -10411,7 +10645,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "$1,000 in Azure credits instantly—no application required",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10424,7 +10658,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Unlock up to $5,000 in total credits with business verification",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10437,7 +10671,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Credits valid for 90 days (initial) and 180 days (post-verification)",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10658,7 +10892,7 @@
    "url": "https://education.github.com/pack",
    "text": "$50 in MongoDB Atlas Credits, plus access to MongoDB Compass and MongoDB University including free certification valued at $150.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10671,7 +10905,7 @@
    "url": "https://education.github.com/pack",
    "text": "Get $25 in Stripe credits to offset fees on products including Stripe Payments, Billing, and more.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10684,7 +10918,7 @@
    "url": "https://education.github.com/pack",
    "text": "Free 6-month trial while you are a student.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2026-12-28T00:00:58Z",
+   "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10736,15 +10970,15 @@
    "type": "api",
    "region": "cn",
    "last_ok": "2026-12-28T00:00:58Z",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "ValueError: no candidate lines",
+   "fail_count": 1
   },
   {
    "sid": "siliconflow",
    "name": "硅基流动 SiliconFlow",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10753,7 +10987,7 @@
    "name": "智谱 BigModel",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10762,7 +10996,7 @@
    "name": "阿里云百炼",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10771,16 +11005,16 @@
    "name": "火山方舟",
    "type": "api",
    "region": "cn",
-   "last_ok": "2026-12-27T18:00:58Z",
-   "last_error": "TimeoutError: The read operation timed out",
-   "fail_count": 1
+   "last_ok": "2026-12-28T06:00:59Z",
+   "last_error": null,
+   "fail_count": 0
   },
   {
    "sid": "openrouter",
    "name": "OpenRouter",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10791,14 +11025,14 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 220
+   "fail_count": 221
   },
   {
    "sid": "cerebras",
    "name": "Cerebras",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10809,7 +11043,7 @@
    "region": "global",
    "last_ok": "2026-12-21T06:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 27
+   "fail_count": 28
   },
   {
    "sid": "google-ai",
@@ -10818,14 +11052,14 @@
    "region": "global",
    "last_ok": "2026-12-26T18:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 5
+   "fail_count": 6
   },
   {
    "sid": "mistral",
    "name": "Mistral AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10834,7 +11068,7 @@
    "name": "Cloudflare Workers AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10843,7 +11077,7 @@
    "name": "NVIDIA NIM",
    "type": "api",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10854,14 +11088,14 @@
    "region": "global",
    "last_ok": "2026-11-30T18:00:57Z",
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "fail_count": 109
+   "fail_count": 110
   },
   {
    "sid": "windsurf",
    "name": "Windsurf",
    "type": "harness",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10870,7 +11104,7 @@
    "name": "Gemini CLI",
    "type": "harness",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10879,7 +11113,7 @@
    "name": "Qwen Code",
    "type": "harness",
    "region": "cn",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10890,7 +11124,7 @@
    "region": "global",
    "last_ok": "2026-12-25T12:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 10
+   "fail_count": 11
   },
   {
    "sid": "manus",
@@ -10899,14 +11133,14 @@
    "region": "global",
    "last_ok": "2026-12-27T06:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 3
+   "fail_count": 4
   },
   {
    "sid": "dify",
    "name": "Dify",
    "type": "agent",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10915,7 +11149,7 @@
    "name": "Modal",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10926,7 +11160,7 @@
    "region": "global",
    "last_ok": "2026-11-04T12:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 214
+   "fail_count": 215
   },
   {
    "sid": "vast",
@@ -10935,7 +11169,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 220
+   "fail_count": 221
   },
   {
    "sid": "lambda",
@@ -10944,7 +11178,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 220
+   "fail_count": 221
   },
   {
    "sid": "colab",
@@ -10953,14 +11187,14 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 220
+   "fail_count": 221
   },
   {
    "sid": "kaggle",
    "name": "Kaggle Notebooks",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10969,7 +11203,7 @@
    "name": "GitHub Student Pack",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10978,7 +11212,7 @@
    "name": "Google for Startups Cloud",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10987,7 +11221,7 @@
    "name": "AWS Activate",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10996,7 +11230,7 @@
    "name": "Azure for Students",
    "type": "student",
    "region": "global",
-   "last_ok": "2026-12-28T00:00:58Z",
+   "last_ok": "2026-12-28T06:00:59Z",
    "last_error": null,
    "fail_count": 0
   }
