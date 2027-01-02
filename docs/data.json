@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:00:58Z",
+ "generated_at": "2027-01-02T12:00:58Z",
  "ok": 26,
  "fail": 4,
  "offers": [
@@ -1304,6 +1304,45 @@
    "source_error": null
   },
   {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "免费档每月含500次应用运行，适合试用核心功能。｜Start for Free 500 app runs / month Includes 500 app runs per workspace per month.",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "免费档含一次性200 AI积分，仅限基础模型，用完可自带API Key。｜200 AI credits total (basic models) Use your one-time AI credits to run supported basic models.",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "dify",
+   "provider": "Dify",
+   "type": "agent",
+   "region": "global",
+   "url": "https://dify.ai/pricing",
+   "text": "社区版开源免费，支持自托管，面向个人开发者与非商业项目。｜Dify Community Edition Open source, with self-hosted deployment and management",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "manus",
    "provider": "Manus",
    "type": "agent",
@@ -1535,7 +1574,7 @@
    "last_seen": "2026-12-22T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "openhands",
@@ -1548,7 +1587,7 @@
    "last_seen": "2026-12-24T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "cerebras",
@@ -2235,6 +2274,19 @@
    "text": "开发者自助注册即赠$5免费额度，按量付费｜Self-serve pay-as-you-go with free $5 credit to start ***",
    "first_seen": "2027-01-02T06:00:58Z",
    "last_seen": "2027-01-02T06:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "cerebras",
+   "provider": "Cerebras",
+   "type": "api",
+   "region": "global",
+   "url": "https://www.cerebras.ai/pricing",
+   "text": "开发者自助按量付费，新用户注册即赠 $5 免费额度用于起步。｜Self-serve pay-as-you-go with free $5 credit to start ***",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": true,
    "source_error": null
@@ -3033,6 +3085,32 @@
    "source_error": null
   },
   {
+   "sid": "cloudflare-ai",
+   "provider": "Cloudflare Workers AI",
+   "type": "api",
+   "region": "global",
+   "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "text": "Workers Free 计划包含 Workers AI 免费额度：每天 10,000 Neurons，超出后需升级或报错。｜10,000 Neurons per day",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "cloudflare-ai",
+   "provider": "Cloudflare Workers AI",
+   "type": "api",
+   "region": "global",
+   "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+   "text": "Workers AI 同时包含在免费与付费 Workers 计划中，按每 1,000 Neurons $0.011 计费。｜Workers AI is included in both the Free and Paid Workers plans and is priced at $0.011 per 1,000 Neurons .",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "deepseek",
    "provider": "DeepSeek 开放平台",
    "type": "api",
@@ -3173,7 +3251,7 @@
    "last_seen": "2026-12-19T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3186,7 +3264,7 @@
    "last_seen": "2026-12-19T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3199,7 +3277,7 @@
    "last_seen": "2026-12-19T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3212,7 +3290,7 @@
    "last_seen": "2026-12-20T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3225,7 +3303,7 @@
    "last_seen": "2026-12-20T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3238,7 +3316,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3251,7 +3329,7 @@
    "last_seen": "2026-12-21T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3264,7 +3342,7 @@
    "last_seen": "2026-12-21T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3277,7 +3355,7 @@
    "last_seen": "2026-12-21T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3290,7 +3368,7 @@
    "last_seen": "2026-12-22T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3303,7 +3381,7 @@
    "last_seen": "2026-12-22T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3316,7 +3394,7 @@
    "last_seen": "2026-12-23T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3329,7 +3407,7 @@
    "last_seen": "2026-12-24T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3342,7 +3420,7 @@
    "last_seen": "2026-12-24T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3355,7 +3433,7 @@
    "last_seen": "2026-12-24T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3368,7 +3446,7 @@
    "last_seen": "2026-12-25T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3381,7 +3459,7 @@
    "last_seen": "2026-12-25T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3394,7 +3472,7 @@
    "last_seen": "2026-12-25T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3407,7 +3485,7 @@
    "last_seen": "2026-12-26T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3420,7 +3498,7 @@
    "last_seen": "2026-12-27T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3433,7 +3511,7 @@
    "last_seen": "2026-12-27T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3446,7 +3524,7 @@
    "last_seen": "2026-12-28T00:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3459,7 +3537,7 @@
    "last_seen": "2026-12-28T06:00:59Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3472,7 +3550,7 @@
    "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3485,7 +3563,7 @@
    "last_seen": "2026-12-29T00:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3498,7 +3576,7 @@
    "last_seen": "2026-12-29T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3511,7 +3589,7 @@
    "last_seen": "2026-12-30T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3524,7 +3602,7 @@
    "last_seen": "2026-12-31T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3537,7 +3615,7 @@
    "last_seen": "2026-12-31T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3550,7 +3628,7 @@
    "last_seen": "2027-01-01T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3563,7 +3641,7 @@
    "last_seen": "2027-01-01T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3576,7 +3654,7 @@
    "last_seen": "2027-01-01T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3589,7 +3667,7 @@
    "last_seen": "2027-01-01T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3602,7 +3680,7 @@
    "last_seen": "2027-01-02T00:00:58Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "mistral",
@@ -3615,7 +3693,7 @@
    "last_seen": "2027-01-02T06:00:58Z",
    "status": "live",
    "is_new": true,
-   "source_error": null
+   "source_error": "ValueError: no candidate lines"
   },
   {
    "sid": "nvidia-nim",
@@ -4749,6 +4827,32 @@
    "source_error": null
   },
   {
+   "sid": "nvidia-nim",
+   "provider": "NVIDIA NIM",
+   "type": "api",
+   "region": "global",
+   "url": "https://build.nvidia.com/",
+   "text": "build.nvidia.com 上所有模型均可免费原型试用，超出速率限制后需改用合作伙伴端点或本地部署｜All models on [build.nvidia.com](https://build.nvidia.com/) are free to prototype with. Once you hit rate limits, see the Deploy section to use partner endpoints or deploy a NIM locally.",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "nvidia-nim",
+   "provider": "NVIDIA NIM",
+   "type": "api",
+   "region": "global",
+   "url": "https://build.nvidia.com/",
+   "text": "免费档按速率限制运行：多数模型最高40次请求/分钟，且不按token计费｜The free tier runs on rate limits - up to 40 requests per minute (RPM) for most models, with no per-token billing.",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "openrouter",
    "provider": "OpenRouter",
    "type": "api",
@@ -5214,7 +5318,7 @@
    "last_seen": "2027-01-01T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5227,7 +5331,7 @@
    "last_seen": "2027-01-01T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5240,7 +5344,7 @@
    "last_seen": "2026-12-30T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5253,7 +5357,7 @@
    "last_seen": "2026-12-27T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5266,7 +5370,7 @@
    "last_seen": "2026-12-27T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5279,7 +5383,7 @@
    "last_seen": "2027-01-01T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5292,7 +5396,7 @@
    "last_seen": "2026-12-21T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5305,7 +5409,7 @@
    "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5318,7 +5422,7 @@
    "last_seen": "2026-12-28T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5331,7 +5435,7 @@
    "last_seen": "2026-12-30T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5344,7 +5448,7 @@
    "last_seen": "2027-01-02T00:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5357,7 +5461,7 @@
    "last_seen": "2026-12-19T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5370,7 +5474,7 @@
    "last_seen": "2026-12-19T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5383,7 +5487,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5396,7 +5500,7 @@
    "last_seen": "2026-12-20T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5409,7 +5513,7 @@
    "last_seen": "2026-12-19T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5422,7 +5526,7 @@
    "last_seen": "2026-12-19T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5435,7 +5539,7 @@
    "last_seen": "2026-12-20T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5448,7 +5552,7 @@
    "last_seen": "2026-12-20T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5461,7 +5565,7 @@
    "last_seen": "2026-12-20T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5474,7 +5578,7 @@
    "last_seen": "2026-12-20T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5487,7 +5591,7 @@
    "last_seen": "2026-12-21T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5500,7 +5604,7 @@
    "last_seen": "2026-12-21T12:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5513,7 +5617,7 @@
    "last_seen": "2026-12-22T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5526,7 +5630,7 @@
    "last_seen": "2026-12-22T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5539,7 +5643,7 @@
    "last_seen": "2026-12-22T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5552,7 +5656,7 @@
    "last_seen": "2026-12-22T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5565,7 +5669,7 @@
    "last_seen": "2026-12-23T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5578,7 +5682,7 @@
    "last_seen": "2026-12-23T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5591,7 +5695,7 @@
    "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5604,7 +5708,7 @@
    "last_seen": "2026-12-23T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5617,7 +5721,7 @@
    "last_seen": "2026-12-24T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5630,7 +5734,7 @@
    "last_seen": "2026-12-24T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5643,7 +5747,7 @@
    "last_seen": "2026-12-24T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5656,7 +5760,7 @@
    "last_seen": "2026-12-24T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5669,7 +5773,7 @@
    "last_seen": "2026-12-26T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5682,7 +5786,7 @@
    "last_seen": "2026-12-26T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5695,7 +5799,7 @@
    "last_seen": "2026-12-25T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5708,7 +5812,7 @@
    "last_seen": "2026-12-25T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5721,7 +5825,7 @@
    "last_seen": "2026-12-28T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5734,7 +5838,7 @@
    "last_seen": "2026-12-28T18:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5747,7 +5851,7 @@
    "last_seen": "2026-12-29T06:01:00Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5760,7 +5864,7 @@
    "last_seen": "2026-12-29T06:01:00Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5773,7 +5877,7 @@
    "last_seen": "2026-12-29T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5786,7 +5890,7 @@
    "last_seen": "2026-12-30T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5799,7 +5903,7 @@
    "last_seen": "2026-12-30T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5812,7 +5916,7 @@
    "last_seen": "2026-12-30T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5825,7 +5929,7 @@
    "last_seen": "2026-12-30T06:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5838,7 +5942,7 @@
    "last_seen": "2026-12-30T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5851,7 +5955,7 @@
    "last_seen": "2026-12-30T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5864,7 +5968,7 @@
    "last_seen": "2026-12-31T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5877,7 +5981,7 @@
    "last_seen": "2026-12-31T00:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5890,7 +5994,7 @@
    "last_seen": "2026-12-31T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5903,7 +6007,7 @@
    "last_seen": "2026-12-31T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5916,7 +6020,7 @@
    "last_seen": "2026-12-31T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5929,7 +6033,7 @@
    "last_seen": "2026-12-31T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5942,7 +6046,7 @@
    "last_seen": "2027-01-01T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5955,7 +6059,7 @@
    "last_seen": "2027-01-01T06:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5968,7 +6072,7 @@
    "last_seen": "2027-01-01T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5981,7 +6085,7 @@
    "last_seen": "2027-01-01T12:00:58Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -5994,7 +6098,7 @@
    "last_seen": "2027-01-01T18:00:57Z",
    "status": "live",
    "is_new": false,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
   },
   {
    "sid": "bigmodel",
@@ -6007,7 +6111,46 @@
    "last_seen": "2027-01-02T00:00:58Z",
    "status": "live",
    "is_new": true,
-   "source_error": "ValueError: no candidate lines"
+   "source_error": null
+  },
+  {
+   "sid": "bigmodel",
+   "provider": "智谱 BigModel",
+   "type": "api",
+   "region": "cn",
+   "url": "https://open.bigmodel.cn/pricing",
+   "text": "智谱开放平台提供永久免费文本模型 GLM-4.7-Flash（200K上下文）：输入、输出、缓存均免费｜文本模型 GLM-4.7-Flash（200K上下文）：输入免费、输出免费、缓存免费",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "bigmodel",
+   "provider": "智谱 BigModel",
+   "type": "api",
+   "region": "cn",
+   "url": "https://open.bigmodel.cn/pricing",
+   "text": "免费视觉模型 GLM-4.6V-Flash：输入、输出、缓存均免费｜视觉模型 GLM-4.6V-Flash：输入免费、输出免费、缓存免费",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "bigmodel",
+   "provider": "智谱 BigModel",
+   "type": "api",
+   "region": "cn",
+   "url": "https://open.bigmodel.cn/pricing",
+   "text": "免费模型的上下文缓存也全部免费｜免费模型（GLM-4.7-Flash、GLM-4.6V-Flash）的缓存也全部免费。",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
   },
   {
    "sid": "volcengine",
@@ -6017,7 +6160,7 @@
    "url": "https://www.volcengine.com/docs/82379/1099320",
    "text": "Managed Agents 首次开通即赠送免费额度包: 30 小时 Agent 运行时 + 500 次 web_search 调用 。 ​",
    "first_seen": "2026-11-04T18:00:57Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -6056,7 +6199,7 @@
    "url": "https://www.volcengine.com/docs/82379/1099320",
    "text": "可在 费用中心 查看免费额度使用情况;请注意费用中心数据更新与实际调用存在小时级延迟。 ​",
    "first_seen": "2026-11-14T00:00:57Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -7440,6 +7583,19 @@
    "source_error": null
   },
   {
+   "sid": "siliconflow",
+   "provider": "硅基流动 SiliconFlow",
+   "type": "api",
+   "region": "cn",
+   "url": "https://siliconflow.cn/pricing",
+   "text": "多个模型免费：Hunyuan-MT-7B、bge-m3、Kolors、SenseVoiceSmall等｜免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3、bge-reranker-v2-m3、Kolors、SenseVoiceSmall，覆盖对话与翻译、向量与重排、图像与语音等场景。",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "kaggle",
    "provider": "Kaggle Notebooks",
    "type": "gpu",
@@ -8220,6 +8376,32 @@
    "source_error": null
   },
   {
+   "sid": "kaggle",
+   "provider": "Kaggle Notebooks",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+   "text": "Notebooks 提供免费 GPU 算力，每周配额 30 小时起（视需求与资源可能更高），配额每周重置｜You can use up to a quota limit per week of GPU. The quota resets weekly and is 30 hours or sometimes higher depending on demand and resources",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "kaggle",
+   "provider": "Kaggle Notebooks",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+   "text": "可使用免费 GPU 算力；交互式会话闲置 60 分钟会自动超时｜We hope help you get the most from our free GPU compute.",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "modal",
    "provider": "Modal",
    "type": "gpu",
@@ -8280,6 +8462,19 @@
    "text": "存储卷每月含 1 TiB 免费额度｜*includes 1 TiB / mo free",
    "first_seen": "2026-11-16T00:00:57Z",
    "last_seen": "2026-12-21T06:00:57Z",
+   "status": "live",
+   "is_new": false,
+   "source_error": null
+  },
+  {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "早期初创公司可申请 Modal 免费计算额度（需申请）｜Early-stage startups can get free compute credits on Modal.",
+   "first_seen": "2026-11-18T12:00:57Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -9572,6 +9767,32 @@
    "source_error": null
   },
   {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "Starter 套餐月费$0，每月赠$30计算额度（GPU/CPU/内存），最多3个席位｜Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month.",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "modal",
+   "provider": "Modal",
+   "type": "gpu",
+   "region": "global",
+   "url": "https://modal.com/pricing",
+   "text": "Volumes 存储每 GiB 每月收费$0.09，但每月含 1 TiB 免费存储额度｜Volumes $0.09 / GiB / mo *includes 1 TiB / mo free",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "gemini-cli",
    "provider": "Gemini CLI",
    "type": "harness",
@@ -9579,7 +9800,7 @@
    "url": "https://github.com/google-gemini/gemini-cli",
    "text": "No free tier or Google AI plans: Free individual access and Google AI Pro / Ultra (Google One) moved to Antigravity CLI on June 18, 2026 ( transition post ).",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10638,6 +10859,45 @@
    "source_error": null
   },
   {
+   "sid": "windsurf",
+   "provider": "Windsurf",
+   "type": "harness",
+   "region": "global",
+   "url": "https://windsurf.com/pricing",
+   "text": "免费档 $0/月，无需信用卡；含少量 agent 编码额度、有限模型、无限内联编辑与 Tab 补全｜The Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions.",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "windsurf",
+   "provider": "Windsurf",
+   "type": "harness",
+   "region": "global",
+   "url": "https://windsurf.com/pricing",
+   "text": "新用户赠送 $200 云额度，有效期 30 天，需关联 GitHub｜$200 Cloud credit for 30 days Access to Devin Bots Requires connected GitHub",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
+   "sid": "windsurf",
+   "provider": "Windsurf",
+   "type": "harness",
+   "region": "global",
+   "url": "https://windsurf.com/pricing",
+   "text": "ChatGPT Free 用户可免费使用 Devin Bots，$0 无需信用卡｜Free with ChatGPT Free $0 · No card needed",
+   "first_seen": "2027-01-02T12:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
+   "status": "live",
+   "is_new": true,
+   "source_error": null
+  },
+  {
    "sid": "aws-activate",
    "provider": "AWS Activate",
    "type": "student",
@@ -10658,7 +10918,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "$1,000 in Azure credits instantly—no application required",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10671,7 +10931,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Unlock up to $5,000 in total credits with business verification",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10684,7 +10944,7 @@
    "url": "https://azure.microsoft.com/en-us/free/students/",
    "text": "Credits valid for 90 days (initial) and 180 days (post-verification)",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10866,7 +11126,7 @@
    "url": "https://education.github.com/pack",
    "text": "$50 in MongoDB Atlas Credits, plus access to MongoDB Compass and MongoDB University including free certification valued at $150.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10879,7 +11139,7 @@
    "url": "https://education.github.com/pack",
    "text": "Get $25 in Stripe credits to offset fees on products including Stripe Payments, Billing, and more.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10892,7 +11152,7 @@
    "url": "https://education.github.com/pack",
    "text": "Free 6-month trial while you are a student.",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10905,7 +11165,7 @@
    "url": "https://cloud.google.com/startup",
    "text": "获享 $300 赠金以及 20 多种提供“始终免费”用量的产品。",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10918,7 +11178,7 @@
    "url": "https://cloud.google.com/startup",
    "text": "AI 赋能的云原生数据迁移服务，可免费使用。",
    "first_seen": "2026-11-03T17:34:19Z",
-   "last_seen": "2027-01-02T06:00:58Z",
+   "last_seen": "2027-01-02T12:00:58Z",
    "status": "live",
    "is_new": false,
    "source_error": null
@@ -10943,7 +11203,7 @@
    "name": "DeepSeek 开放平台",
    "type": "api",
    "region": "cn",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10952,7 +11212,7 @@
    "name": "硅基流动 SiliconFlow",
    "type": "api",
    "region": "cn",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10961,16 +11221,16 @@
    "name": "智谱 BigModel",
    "type": "api",
    "region": "cn",
-   "last_ok": "2027-01-02T00:00:58Z",
-   "last_error": "ValueError: no candidate lines",
-   "fail_count": 1
+   "last_ok": "2027-01-02T12:00:58Z",
+   "last_error": null,
+   "fail_count": 0
   },
   {
    "sid": "aliyun-bailian",
    "name": "阿里云百炼",
    "type": "api",
    "region": "cn",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10979,7 +11239,7 @@
    "name": "火山方舟",
    "type": "api",
    "region": "cn",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -10990,7 +11250,7 @@
    "region": "global",
    "last_ok": "2027-01-01T00:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 5
+   "fail_count": 6
   },
   {
    "sid": "groq",
@@ -10999,14 +11259,14 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 241
+   "fail_count": 242
   },
   {
    "sid": "cerebras",
    "name": "Cerebras",
    "type": "api",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11017,7 +11277,7 @@
    "region": "global",
    "last_ok": "2026-12-21T06:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 48
+   "fail_count": 49
   },
   {
    "sid": "google-ai",
@@ -11026,7 +11286,7 @@
    "region": "global",
    "last_ok": "2027-01-01T00:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 5
+   "fail_count": 6
   },
   {
    "sid": "mistral",
@@ -11034,15 +11294,15 @@
    "type": "api",
    "region": "global",
    "last_ok": "2027-01-02T06:00:58Z",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "ValueError: no candidate lines",
+   "fail_count": 1
   },
   {
    "sid": "cloudflare-ai",
    "name": "Cloudflare Workers AI",
    "type": "api",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11051,7 +11311,7 @@
    "name": "NVIDIA NIM",
    "type": "api",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11062,14 +11322,14 @@
    "region": "global",
    "last_ok": "2026-11-30T18:00:57Z",
    "last_error": "HTTPError: HTTP Error 403: Forbidden",
-   "fail_count": 130
+   "fail_count": 131
   },
   {
    "sid": "windsurf",
    "name": "Windsurf",
    "type": "harness",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11078,7 +11338,7 @@
    "name": "Gemini CLI",
    "type": "harness",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11087,7 +11347,7 @@
    "name": "Qwen Code",
    "type": "harness",
    "region": "cn",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11097,8 +11357,8 @@
    "type": "agent",
    "region": "global",
    "last_ok": "2027-01-02T06:00:58Z",
-   "last_error": null,
-   "fail_count": 0
+   "last_error": "ValueError: no candidate lines",
+   "fail_count": 1
   },
   {
    "sid": "manus",
@@ -11107,14 +11367,14 @@
    "region": "global",
    "last_ok": "2026-12-31T18:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 6
+   "fail_count": 7
   },
   {
    "sid": "dify",
    "name": "Dify",
    "type": "agent",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11123,7 +11383,7 @@
    "name": "Modal",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11134,7 +11394,7 @@
    "region": "global",
    "last_ok": "2026-11-04T12:00:57Z",
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 235
+   "fail_count": 236
   },
   {
    "sid": "vast",
@@ -11143,7 +11403,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 241
+   "fail_count": 242
   },
   {
    "sid": "lambda",
@@ -11152,7 +11412,7 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 241
+   "fail_count": 242
   },
   {
    "sid": "colab",
@@ -11161,14 +11421,14 @@
    "region": "global",
    "last_ok": null,
    "last_error": "ValueError: no candidate lines",
-   "fail_count": 241
+   "fail_count": 242
   },
   {
    "sid": "kaggle",
    "name": "Kaggle Notebooks",
    "type": "gpu",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11177,7 +11437,7 @@
    "name": "GitHub Student Pack",
    "type": "student",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11186,7 +11446,7 @@
    "name": "Google for Startups Cloud",
    "type": "student",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11195,7 +11455,7 @@
    "name": "AWS Activate",
    "type": "student",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   },
@@ -11204,7 +11464,7 @@
    "name": "Azure for Students",
    "type": "student",
    "region": "global",
-   "last_ok": "2027-01-02T06:00:58Z",
+   "last_ok": "2027-01-02T12:00:58Z",
    "last_error": null,
    "fail_count": 0
   }
